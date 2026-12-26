@@ -1,38 +1,5 @@
 [
   {
-    "article_id": "CBMivAFBVV95cUxOaURvZFc3b1FCcmNib0JqTTBnZmw2V29sdU9fZ1l4a0V5cDViSDE4TFZLVFh5eW84c2RxYmd3U2hFbjJfQUJTcnVScEZWcGwwc29WSFMySExGY1FrY2szbHctOXh2NWdqUmdQT3ZpdHlpUUpyeFR2ZGRxaVpjOWlQa3dSeV9ZclYxY0l6U1NrcDhLTW9BakFMSXhsSW1wdlYwWS1nSVA2N0NyLXlmVDY1STNEaXNCcWtVblNEZA",
-    "title": "Exclusive | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
-    "link": "https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be",
-    "snippet": "A powerful Emirati royal has backed out of a high-profile investment in a cryptocurrency company co-owned by President Trump, as the Gulf ...",
-    "photo_url": "https://images.wsj.net/im-66589419?width=700&height=700",
-    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNUJXamRYUzBONWVuSkZhRmRVVFJDcUJCaXFCQ2dLTWdZcE01VE9IUWs=-w200-h200-p-df-rw",
-    "published_datetime_utc": "2026-12-23T10:00:00.000Z",
-    "authors": [
-      "Josh Dawsey",
-      "Sam Kessler",
-      "Eliot Brown"
-    ],
-    "source_url": "https://www.wsj.com",
-    "source_name": "WSJ",
-    "source_logo_url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.wsj.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_favicon_url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.wsj.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_publication_id": "CAAqIAgKIhpDQklTRFFnTWFna0tCM2R6YWk1amIyMG9BQVAB",
-    "related_topics": [
-      {
-        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZvTTIxM1h6ZHFaQklDWlc0b0FBUAE",
-        "topic_name": "Josh Dawsey"
-      },
-      {
-        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZ6TWpOMGR6VjZOQklDWlc0b0FBUAE",
-        "topic_name": "Sam Kessler"
-      },
-      {
-        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZvYW1JM2VtUnFjUklDWlc0b0FBUAE",
-        "topic_name": "Eliot Brown"
-      }
-    ]
-  },
-  {
     "article_id": "CBMilgFBVV95cUxNX3c3dG1OaEJRckVEU0tLWkl3eDc0TDY0cmJEOGVrVkFHamF6WWowX1h0TXdvVUg5dUhFR05SZ1F5cEVNbVUyQnpWUzVVamlPZ19aWDZIZGJQSk1FRkQxRW1uME9oX0xjTDFRcWFzQkxOdkFVakJFeU1zQWJkN05DSmpfaEJIYmg3a0xvZW9EUWlKbF93OEE",
     "title": "Complying with IRS Rules on Cryptocurrency Reporting",
     "link": "https://www.cpajournal.com/2026/12/21/complying-with-irs-rules-on-cryptocurrency-reporting/",
@@ -86,6 +53,39 @@
     "source_favicon_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.justice.gov&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
     "source_publication_id": "CAAqJQgKIh9DQklTRVFnTWFnMEtDMnAxYzNScFkyVXVaMjkyS0FBUAE",
     "related_topics": []
+  },
+  {
+    "article_id": "CBMivAFBVV95cUxOaURvZFc3b1FCcmNib0JqTTBnZmw2V29sdU9fZ1l4a0V5cDViSDE4TFZLVFh5eW84c2RxYmd3U2hFbjJfQUJTcnVScEZWcGwwc29WSFMySExGY1FrY2szbHctOXh2NWdqUmdQT3ZpdHlpUUpyeFR2ZGRxaVpjOWlQa3dSeV9ZclYxY0l6U1NrcDhLTW9BakFMSXhsSW1wdlYwWS1nSVA2N0NyLXlmVDY1STNEaXNCcWtVblNEZA",
+    "title": "Exclusive | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
+    "link": "https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be",
+    "snippet": "A powerful Emirati royal has backed out of a high-profile investment in a cryptocurrency company co-owned by President Trump, as the Gulf ...",
+    "photo_url": "https://images.wsj.net/im-66589419?width=700&height=700",
+    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNUJXamRYUzBONWVuSkZhRmRVVFJDcUJCaXFCQ2dLTWdZcE01VE9IUWs=-w200-h200-p-df-rw",
+    "published_datetime_utc": "2026-12-23T10:00:00.000Z",
+    "authors": [
+      "Josh Dawsey",
+      "Sam Kessler",
+      "Eliot Brown"
+    ],
+    "source_url": "https://www.wsj.com",
+    "source_name": "WSJ",
+    "source_logo_url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.wsj.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_favicon_url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.wsj.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_publication_id": "CAAqIAgKIhpDQklTRFFnTWFna0tCM2R6YWk1amIyMG9BQVAB",
+    "related_topics": [
+      {
+        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZvTTIxM1h6ZHFaQklDWlc0b0FBUAE",
+        "topic_name": "Josh Dawsey"
+      },
+      {
+        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZ6TWpOMGR6VjZOQklDWlc0b0FBUAE",
+        "topic_name": "Sam Kessler"
+      },
+      {
+        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZvYW1JM2VtUnFjUklDWlc0b0FBUAE",
+        "topic_name": "Eliot Brown"
+      }
+    ]
   },
   {
     "article_id": "CBMijAFBVV95cUxNMzd2MGJUalhGWTY4dG1ka2lsWjhNb1lJbkhickNtRmFaZUxjTHUyTkZ1a1UzSzBSemIwaUd4UldVSjRXNmVfc21oVTFPRllDcjZtdm5fcWJmWHQ3amNLaDhZbmNlNzZPQldURTYzdlFoZ3BWYTE2S3B3ZVlnZENha1NWS1AxYkxMeHFhaA",
@@ -180,22 +180,6 @@
     "source_logo_url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.cbsnews.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
     "source_favicon_url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.cbsnews.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
     "source_publication_id": "CAAqJQgKIh9DQklTRVFnTWFnMEtDMk5pYzI1bGQzTXVZMjl0S0FBUAE",
-    "related_topics": []
-  },
-  {
-    "article_id": "CBMigwFBVV95cUxNUmxyM21COW9nV1dmZTRIaUtwRFZMYzN5ckV6RGVNcDZNdWVtdnEyMzdoVkJ6dy1MNGhHNjItZWt3RDhyc1RpSUFCMW5JcFNYM0JwaWh2V0ZCNDRHWUZRR0hZZDRjWmpJNTRxWk0tbEY2eDBmZGEtQTJxMFBUSnE3VGFjRQ",
-    "title": "Ohio Attorney General Urges Ban On Cryptocurrency Kiosks",
-    "link": "https://www.jdsupra.com/legalnews/ohio-attorney-general-urges-ban-on-4839976/",
-    "snippet": "Ohio Attorney General Andy Wilson urged the General Assembly to ban cryptocurrency kiosks, going beyond the consumer protection measures in a ...",
-    "photo_url": "https://jdsupra-static.s3.amazonaws.com/profile-images/hr.13091_35.jpg",
-    "thumbnail_url": "https://news.google.com/api/attachments/CC8iL0NnNUJXVW81VTNrMFR6bGFUMjFXVFJEZ0F4aUFCU2dLTWdrUmdvcFBSV1JGN1FF=-w200-h200-p-df-rw",
-    "published_datetime_utc": "2026-12-21T19:28:04.000Z",
-    "authors": [],
-    "source_url": "https://www.jdsupra.com",
-    "source_name": "JD Supra",
-    "source_logo_url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.jdsupra.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_favicon_url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.jdsupra.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_publication_id": "CAAqJQgKIh9DQklTRVFnTWFnMEtDMnBrYzNWd2NtRXVZMjl0S0FBUAE",
     "related_topics": []
   },
   {
@@ -332,6 +316,29 @@
     "related_topics": []
   },
   {
+    "article_id": "CBMiqgFBVV95cUxNb2pKZUhPZ2dsNXVEUXF6c2FFbmJOYjFGREVLR0VJZWgxZ2V1X3NSaGFONWVYQlJ5Wl9MdHM3QlNUVlFic1NfS0tHVFlYZ2xfQXlPZ1p5QW5lSkNYSVlIbW1fZTVxM0VNUUJWVWZlV1IzNHJZLVE1OEk1RmZNcE55YkUwRGJnWFJGTmZkdGhxQTdZZENubDFDLW1CMHB6aHBqejJmQlIwM0lBZw",
+    "title": "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher",
+    "link": "https://www.fool.com/investing/2026/12/25/1-unstoppable-cryptocurrency-to-buy-before-it-soars-even-higher/",
+    "snippet": "This standout AI crypto is up 1,800% in 2026. Can it deliver an encore performance in 2027? By Dominic Basulto – Dec 25, 2026 at 7:00AM EST.",
+    "photo_url": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/239feda44b6897c6f6731835220a3df3e246746f-1468x826.png",
+    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNUNiVEpsWW5Ob1JpMDRiWEZxVFJDZkF4amlCU2dLTWdZTmtvZ0lOZ1U=-w200-h200-p-df-rw",
+    "published_datetime_utc": "2026-12-25T12:00:02.000Z",
+    "authors": [
+      "Dominic Basulto"
+    ],
+    "source_url": "https://www.fool.com",
+    "source_name": "The Motley Fool",
+    "source_logo_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.fool.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_favicon_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.fool.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_publication_id": "CAAqIQgKIhtDQklTRGdnTWFnb0tDR1p2YjJ3dVkyOXRLQUFQAQ",
+    "related_topics": [
+      {
+        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZtTTNwemJUQnhlaElDWlc0b0FBUAE",
+        "topic_name": "Dominic Basulto"
+      }
+    ]
+  },
+  {
     "article_id": "CBMirgFBVV95cUxNTENoRmJYUEI1dVpzV1A2WTQzTTNENmJuT3dnNnZhakxIVnJKWkRGWnlERk9aU1dCYmg2S1R2Z2p4RGRJSjR1YS1CTUZ3OW5nWXI0NnAxMEJBY3ZsUHhva2ZjazBfVjJ6dUJ3LWhxaHVvRjNadnJMd0tfWE5LV01DNXhXdWFOMlNTbGRMVFRwVVYyekI3T2xzZlVEcnJXR05UazZfaFlGMW9SVDNLdnc",
     "title": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen",
     "link": "https://www.nasdaq.com/articles/1-top-cryptocurrency-buy-roughly-130-upside-over-next-year-according-td-cowen",
@@ -378,29 +385,6 @@
     ]
   },
   {
-    "article_id": "CBMiqgFBVV95cUxNb2pKZUhPZ2dsNXVEUXF6c2FFbmJOYjFGREVLR0VJZWgxZ2V1X3NSaGFONWVYQlJ5Wl9MdHM3QlNUVlFic1NfS0tHVFlYZ2xfQXlPZ1p5QW5lSkNYSVlIbW1fZTVxM0VNUUJWVWZlV1IzNHJZLVE1OEk1RmZNcE55YkUwRGJnWFJGTmZkdGhxQTdZZENubDFDLW1CMHB6aHBqejJmQlIwM0lBZw",
-    "title": "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher",
-    "link": "https://www.fool.com/investing/2026/12/25/1-unstoppable-cryptocurrency-to-buy-before-it-soars-even-higher/",
-    "snippet": "This standout AI crypto is up 1,800% in 2026. Can it deliver an encore performance in 2027? By Dominic Basulto – Dec 25, 2026 at 7:00AM EST.",
-    "photo_url": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/239feda44b6897c6f6731835220a3df3e246746f-1468x826.png",
-    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNUNiVEpsWW5Ob1JpMDRiWEZxVFJDZkF4amlCU2dLTWdZTmtvZ0lOZ1U=-w200-h200-p-df-rw",
-    "published_datetime_utc": "2026-12-25T12:00:02.000Z",
-    "authors": [
-      "Dominic Basulto"
-    ],
-    "source_url": "https://www.fool.com",
-    "source_name": "The Motley Fool",
-    "source_logo_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.fool.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_favicon_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.fool.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_publication_id": "CAAqIQgKIhtDQklTRGdnTWFnb0tDR1p2YjJ3dVkyOXRLQUFQAQ",
-    "related_topics": [
-      {
-        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZtTTNwemJUQnhlaElDWlc0b0FBUAE",
-        "topic_name": "Dominic Basulto"
-      }
-    ]
-  },
-  {
     "article_id": "CBMi6wFBVV95cUxOUlBQZVJQdzhGZUlXN3kwZDUtVFV1UGhIZ013ZmRvSmhYQVBMbTQydGhHV21XRml4RWxFT1VOcGVubFRCLUhnS0lWX0t5X3ItaTJnbkdVclVCb3FMSUIyN3ZMMTlqYklZTmQydk9PVzRMcWk3WkxYQ3ZhYy1rUjdoWHZJeWxPT1ZkTnh3LVVoZENSekF0T2hSd2ptMFA3akpXWEE1czAzX1pxaHNjU1pocDRFNWJuRmd5VzhsbGlDZlJBUGxNSWNqSFBpNWdwTVl5YXBJZTQtZHVYTXFaSlV6R0VsQk1nVUt1RzhR",
     "title": "A Factory Delivery Gives Blockchain a Job Beyond Cryptocurrency",
     "link": "https://www.wausaudailyherald.com/story/special/contributor-content/2026/12/22/a-factory-delivery-gives-blockchain-a-job-beyond-cryptocurrency/93353336007/",
@@ -415,6 +399,29 @@
     "source_favicon_url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.wausaudailyherald.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
     "source_publication_id": "CAAqMggKIixDQklTR3dnTWFoY0tGWGRoZFhOaGRXUmhhV3g1YUdWeVlXeGtMbU52YlNnQVAB",
     "related_topics": []
+  },
+  {
+    "article_id": "CBMiswFBVV95cUxPdm5mTEI2ZlJPYnRiRUQydnh5a2kzUk5YamxEYmVqUmFRWnRQS1dTMjA2V3dKRmNXc1lNazc4dm85cTJqdEkxRmJlYmJDdFN2ZnVwc1VSeko2WWVuam9iLW9nSGNxRXY0bnhoaG5PSUJHTHM2ZnhteFZiczlja2RudnZyU0hNVU9VRUNkdU1sYS1pYlBSYnFTTFhJeng3LWxrXzFWTDFKZldOZ0hUbXpqTzNxa9IBxwFBVV95cUxOQ1ZUaTM5TXk1b0U2SUc1TW1GZDR5NW9XMVRzOTdoQWFFc0RwS3NGeGR6VzlDbkhFODZuTHhsa0dSTnhjWjVJR1BIWnhNNU5hQnQ4Yk85VWNZbTdZa1p4N1NRWkdqQmlxTUVUa3lobWhrTFh6bzdDSGpTeGRjbTU3VW0yNVc3VHRPa3FzdENZS1A3bVd4T1pEVXFVRE9sbzRKX2EyUTVuVHJWZDZYWkQ1WV96a21RMS1sTTlWR3Q2czFzM3k5cjVr",
+    "title": "New Florida laws taking effect Jan. 1, 2027: Amendment 3, voting, cryptocurrency and more",
+    "link": "https://www.wflx.com/2026/12/22/new-florida-laws-taking-effect-jan-1-2027-amendment-3-voting-cryptocurrency-more/",
+    "snippet": "A new year will bring several new laws to Florida, with changes affecting how residents register to vote, use cryptocurrency kiosks, ...",
+    "photo_url": "https://gray-wflx-prod.gtv-cdn.com/resizer/v2/IXYWBQVQDFKWVNGKRQOFMK5PQA.jpg?auth=802a8a7aad35a321bfffd85b42d799660878f0e58bc235298584fb74778ee093&width=1200&height=600&smart=true",
+    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNWxhRmRXVlRJM1VtaHdNRWREVFJDSEF4aVBCaWdLTWdZQllvTHByUVk=-w200-h200-p-df-rw",
+    "published_datetime_utc": "2026-12-23T05:08:43.000Z",
+    "authors": [
+      "Scott Sutton"
+    ],
+    "source_url": "https://www.wflx.com",
+    "source_name": "WFLX",
+    "source_logo_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.wflx.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_favicon_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.wflx.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_publication_id": "CAAqIQgKIhtDQklTRGdnTWFnb0tDSGRtYkhndVkyOXRLQUFQAQ",
+    "related_topics": [
+      {
+        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZ0ZG5SdE1uWTNiaElDWlc0b0FBUAE",
+        "topic_name": "Scott Sutton"
+      }
+    ]
   },
   {
     "article_id": "CBMixgFBVV95cUxOS2NORWJjN0JrNkhkRmNzdmYyaWxsekliS0tZa1YzeDNILWlmVGZ0Ry11SkkwaDI4N2VhMGZPeW9EYkdjNWl3eDlNYWY2cTlPbE5wbnJqWWNUeWNfNklwaVNFUjZPR3NvQ0owUXFDdmRyQmwtVkxWTjNjS0tENlRYT0RMeHR5bmthZmRXV0dnTUo1OVlNR3Q2MmNvNnRaWTlPa25OeXRudENucXBSclpCUnpKNnpEQmt4eThzMkpZUnFVZTY3Smc",
@@ -541,6 +548,38 @@
     "related_topics": []
   },
   {
+    "article_id": "CBMi0AFBVV95cUxNdHpPVDB1N0Jpalp3TnV1endBb1FuT1V3ZDB5d3VfNnpIMDFYLWJWMGlpLWdEY0lfMVg5NDlXMTlzdkxZZjB3Z2FWOEpObVVub0FCTG13Tk9ZZGozTGMwWEtLbXRiTmRLc2tqdzJwYzRPXzdldFlMLUo2OU1pNkp4S2M3MnZSaDRvUEYwZllfSDhjU2hMVXBRdFlQNzdQclhaNEtaVmNVejVCZ25OcVFzc3VaOTZ5NVhBcndJWnVVTUkybFR5SjFHT2lWY3RFRTVz",
+    "title": "Credit, Debit, Peer-to-Peer or Cryptocurrency Fraud: Which Victims Are Most Likely to Get Their Money Back?",
+    "link": "https://www.moneytalksnews.com/credit-debit-peer-to-peer-or-cryptocurrency-fraud-which-victims-are-most-likely-to-get-their-money-back/",
+    "snippet": "Nine in 10 U.S. adults say they have run into a cyberattack or online fraud attempt at some point, and 17% have lost money to a fraudster, ...",
+    "photo_url": "https://www.moneytalksnews.com/workers/images/width=1280,height=853,fit=crop,gravity=auto/wp-content/uploads/2021/10/26105123/shutterstock_1939111636-scaled.jpg?s=c6136ae82f16d9a13d6da17447590a685ce582fecffd84dd2d610be81aa878fb",
+    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNVdWMVJGV2xSbFl6aE1VbGhMVFJERUF4aW1CU2dLTWdZQkVJcXJRUVU=-w200-h200-p-df-rw",
+    "published_datetime_utc": "2026-12-24T15:45:28.000Z",
+    "authors": [],
+    "source_url": "https://www.moneytalksnews.com",
+    "source_name": "Money Talks News",
+    "source_logo_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.moneytalksnews.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_favicon_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.moneytalksnews.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_publication_id": "CAAqLggKIihDQklTR0FnTWFoUUtFbTF2Ym1WNWRHRnNhM051WlhkekxtTnZiU2dBUAE",
+    "related_topics": []
+  },
+  {
+    "article_id": "CBMiZEFVX3lxTFBkdzU0aHFvdlZpMGM2NlM0SG1jZEVaQVdxcDRZMWNfVjBpV2NCUE1pQ05ocWNLSVJvMnFrTUtEWUI4TElVT0hqNnk1ekh6cm5jRTUzam84SnBRSVJhZGFIcl9YaXk",
+    "title": "Data Universe USD (SN13-USD) Cryptocurrency Forum & Discussion - Yahoo Finance",
+    "link": "https://ca.finance.yahoo.com/quote/SN13-USD/community/",
+    "snippet": "Find the latest Data Universe USD (SN13-USD) cryptocurrency discussion in Yahoo Finance's forum. Share your opinions and get diverse opinions from other ...",
+    "photo_url": null,
+    "thumbnail_url": null,
+    "published_datetime_utc": "2026-12-23T11:50:32.000Z",
+    "authors": [],
+    "source_url": "https://ca.finance.yahoo.com",
+    "source_name": "Yahoo! Finance Canada",
+    "source_logo_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://ca.finance.yahoo.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_favicon_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://ca.finance.yahoo.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_publication_id": "CAAqMQgKIitDQklTR2dnTWFoWUtGR05oTG1acGJtRnVZMlV1ZVdGb2IyOHVZMjl0S0FBUAE",
+    "related_topics": []
+  },
+  {
     "article_id": "CBMirwFBVV95cUxPekNraTJrZGtqTWNENDB1eFl1TzRycUtjQlRwWFF1TDZNOW1tcEFsYmo3clBYb0I2dnBTb2lvcWtnVklxSzlYc0VTMXdKQk9uNmxKV1ZOaXdQUHhOVjhrYlFqc2lHWW5xU1pKdVNiMHdyaDBybGIzbGZjQnhCc05tMzBCN1lZZTgzUnlFMWh1cUViZWdBMzNIUHpWUDItVVhkOWV6Mkw1b0cwWEROTXV30gG0AUFVX3lxTFA4TEIwVHZTaDktYXV5MXJMRlRQdmpvYm9mSjF4OFAxRTktWkhkN3VCc3RCbGVyWDUtbzU4ckttTzdfVm9VYWF3d1piOGlscDhxRUtfMGdnZVJLbDJ1cEtUMmFjLVJxR3ZVU0tWUDlaNWJVejQ4QU90R18xclI3Qk4tM2pLNm1QdlIwVTZ0VU5VLUdsV0tEZVlzM1UzYWtwOGJnaXhWR0Mtd1JwTFJVX2pNM2JSdg",
     "title": "Israel orders seizure of 53 cryptocurrency wallets holding over $6M",
     "link": "https://www.middleeastmonitor.com/20261224-israel-orders-seizure-of-53-cryptocurrency-wallets-holding-over-6m/",
@@ -596,22 +635,6 @@
     "related_topics": []
   },
   {
-    "article_id": "CBMi0AFBVV95cUxNdHpPVDB1N0Jpalp3TnV1endBb1FuT1V3ZDB5d3VfNnpIMDFYLWJWMGlpLWdEY0lfMVg5NDlXMTlzdkxZZjB3Z2FWOEpObVVub0FCTG13Tk9ZZGozTGMwWEtLbXRiTmRLc2tqdzJwYzRPXzdldFlMLUo2OU1pNkp4S2M3MnZSaDRvUEYwZllfSDhjU2hMVXBRdFlQNzdQclhaNEtaVmNVejVCZ25OcVFzc3VaOTZ5NVhBcndJWnVVTUkybFR5SjFHT2lWY3RFRTVz",
-    "title": "Credit, Debit, Peer-to-Peer or Cryptocurrency Fraud: Which Victims Are Most Likely to Get Their Money Back?",
-    "link": "https://www.moneytalksnews.com/credit-debit-peer-to-peer-or-cryptocurrency-fraud-which-victims-are-most-likely-to-get-their-money-back/",
-    "snippet": "Nine in 10 U.S. adults say they have run into a cyberattack or online fraud attempt at some point, and 17% have lost money to a fraudster, ...",
-    "photo_url": "https://www.moneytalksnews.com/workers/images/width=1280,height=853,fit=crop,gravity=auto/wp-content/uploads/2021/10/26105123/shutterstock_1939111636-scaled.jpg?s=c6136ae82f16d9a13d6da17447590a685ce582fecffd84dd2d610be81aa878fb",
-    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNVdWMVJGV2xSbFl6aE1VbGhMVFJERUF4aW1CU2dLTWdZQkVJcXJRUVU=-w200-h200-p-df-rw",
-    "published_datetime_utc": "2026-12-24T15:45:28.000Z",
-    "authors": [],
-    "source_url": "https://www.moneytalksnews.com",
-    "source_name": "Money Talks News",
-    "source_logo_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.moneytalksnews.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_favicon_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.moneytalksnews.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_publication_id": "CAAqLggKIihDQklTR0FnTWFoUUtFbTF2Ym1WNWRHRnNhM051WlhkekxtTnZiU2dBUAE",
-    "related_topics": []
-  },
-  {
     "article_id": "CBMiqAFBVV95cUxNRGd4WW45TkZxMkdzZmo3Mk9WOGE2XzRhYzEzM0xvUUxEcFY3OGVpem1RQ2ZMSFJaNEc1QnYyTzdLbUZhb2pzRVZaZlhMSi1zTmc2LVAyWmtxaDdrVTlkZFZvaGRRaDkwcjlXYWV4Vm1Mckt1Mndqd05LVGtLOFo2MDJRR0JYZUNhdEg3cExkbi1Udlk4VVp1YkhYWTlBazVaY1lLTi1FejU",
     "title": "Cryptocurrency Adoption by Gen Z: Investment Opportunity or Financial Ruin?",
     "link": "https://finance.yahoo.com/markets/crypto/articles/cryptocurrency-adoption-gen-z-investment-170039543.html",
@@ -633,22 +656,6 @@
         "topic_name": "Lydia Kibet"
       }
     ]
-  },
-  {
-    "article_id": "CBMiY0FVX3lxTFBKX2QwRUozTVRRcnJuUGxtbmd1MEszTnk1aVp5UE5LVTZTYmhpby1XOUFSSGR5WGp5N1NKMXZ3YkF2MmFhYU5zY3JaZWtQN3ZNM0kwN1gySGtLUjE5a0VIQVlYbw",
-    "title": "House Party Protocol USD (HPP-USD) Cryptocurrency Forum & Discussion - Yahoo Finance",
-    "link": "https://ca.finance.yahoo.com/quote/HPP-USD/community/",
-    "snippet": "House Party Protocol USD Price (HPP-USD) 0.002553 +0.000109 (+4.47%) As of 11:37:05 p.m. UTC.",
-    "photo_url": null,
-    "thumbnail_url": null,
-    "published_datetime_utc": "2026-12-22T23:39:40.000Z",
-    "authors": [],
-    "source_url": "https://ca.finance.yahoo.com",
-    "source_name": "Yahoo! Finance Canada",
-    "source_logo_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://ca.finance.yahoo.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_favicon_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://ca.finance.yahoo.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_publication_id": "CAAqMQgKIitDQklTR2dnTWFoWUtGR05oTG1acGJtRnVZMlV1ZVdGb2IyOHVZMjl0S0FBUAE",
-    "related_topics": []
   },
   {
     "article_id": "CBMiywFBVV95cUxPdDRnQkFHbGJXa1dIZy1QLWJ2bUhobXZuWU42S2VjYkM2RlZBZ1BGZ25MQ016X1ZzSFh6ektZQkxNeGMwdlptX0g3aU5YUWFVc0kzQUZuTDdRMnBkVkhvREh3X2pPM2lVT3RQcFhLWER0YUJEVzd0QVZhcFlhUUJ1ZVZtSDJBeEdUendFQ0hyU2VLT0IzR1MycG1MaklERGhSYVRBd1JaVDY2UmppamlCdzBFT2lnbkk4RHNKbTlzQ3BfVnRmM3oyNVVvOA",
@@ -680,6 +687,22 @@
     "source_logo_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.reuters.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
     "source_favicon_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.reuters.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
     "source_publication_id": "CAAqJQgKIh9DQklTRVFnTWFnMEtDM0psZFhSbGNuTXVZMjl0S0FBUAE",
+    "related_topics": []
+  },
+  {
+    "article_id": "CBMiY0FVX3lxTFBKX2QwRUozTVRRcnJuUGxtbmd1MEszTnk1aVp5UE5LVTZTYmhpby1XOUFSSGR5WGp5N1NKMXZ3YkF2MmFhYU5zY3JaZWtQN3ZNM0kwN1gySGtLUjE5a0VIQVlYbw",
+    "title": "House Party Protocol USD (HPP-USD) Cryptocurrency Forum & Discussion - Yahoo Finance",
+    "link": "https://ca.finance.yahoo.com/quote/HPP-USD/community/",
+    "snippet": "House Party Protocol USD Price (HPP-USD) 0.002553 +0.000109 (+4.47%) As of 11:37:05 p.m. UTC.",
+    "photo_url": null,
+    "thumbnail_url": null,
+    "published_datetime_utc": "2026-12-22T23:39:40.000Z",
+    "authors": [],
+    "source_url": "https://ca.finance.yahoo.com",
+    "source_name": "Yahoo! Finance Canada",
+    "source_logo_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://ca.finance.yahoo.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_favicon_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://ca.finance.yahoo.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_publication_id": "CAAqMQgKIitDQklTR2dnTWFoWUtGR05oTG1acGJtRnVZMlV1ZVdGb2IyOHVZMjl0S0FBUAE",
     "related_topics": []
   },
   {
@@ -715,22 +738,6 @@
     "related_topics": []
   },
   {
-    "article_id": "CBMitAFBVV95cUxNQzZVVlQzclZYTHdaWTNDVEt4WktUYkNiYnBLSG5tOGZFdWhEN1FBUVl4eGV1SlNCUWNWLU05anFJLUI4TzZfN1pwR2oxampxX0NLS0p5akMxQUdCekttYVF6U1NHeV9YRnNxel9mU0tFYTBhRlN2QVU1MHB1V3paZDM5Q2VqbW1wUE94TW5OUk5ta2ZWNG1tRk1WcXExYW1HakFrTnRyVERiR1VUdXFIMThyd2Y",
-    "title": "Experiments with 36 Large Language Models: Why AI Favors Cryptocurrency Over Fiat Currency",
-    "link": "https://www.moomoo.com/news/post/1008582802/experiments-with-36-large-language-models-why-ai-favors-cryptocurrency",
-    "snippet": "In 43.4% of cases, AI Agents use stablecoins as the settlement currency; in 30.9% of cases, AI Agents choose Bitcoin as the settlement currency. An interesting ...",
-    "photo_url": null,
-    "thumbnail_url": null,
-    "published_datetime_utc": "2026-12-25T13:02:05.000Z",
-    "authors": [],
-    "source_url": "https://www.moomoo.com",
-    "source_name": "Moomoo",
-    "source_logo_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.moomoo.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_favicon_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.moomoo.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_publication_id": null,
-    "related_topics": []
-  },
-  {
     "article_id": "CBMia0FVX3lxTE42MFhrQmJGeEh4NHUwVllhRTh1OHVrbUdWSUNmb3J0SkhSU2szS1dOelZ6dTduaXZndkpya05ZWFctRnlyLUQ1dV9rcUVId0lkRXRQY3BvMkFwcnNoNGpadjhYenBNSnR2LTRR",
     "title": "Symmio USD (SYMM36013-USD) Cryptocurrency Forum & Discussion - Yahoo Finance",
     "link": "https://ca.finance.yahoo.com/quote/SYMM36013-USD/community/",
@@ -760,22 +767,6 @@
     "source_logo_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.pymnts.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
     "source_favicon_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.pymnts.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
     "source_publication_id": "CAAqJAgKIh5DQklTRUFnTWFnd0tDbkI1Ylc1MGN5NWpiMjBvQUFQAQ",
-    "related_topics": []
-  },
-  {
-    "article_id": "CBMiZEFVX3lxTFBkdzU0aHFvdlZpMGM2NlM0SG1jZEVaQVdxcDRZMWNfVjBpV2NCUE1pQ05ocWNLSVJvMnFrTUtEWUI4TElVT0hqNnk1ekh6cm5jRTUzam84SnBRSVJhZGFIcl9YaXk",
-    "title": "Data Universe USD (SN13-USD) Cryptocurrency Forum & Discussion - Yahoo Finance",
-    "link": "https://ca.finance.yahoo.com/quote/SN13-USD/community/",
-    "snippet": "Find the latest Data Universe USD (SN13-USD) cryptocurrency discussion in Yahoo Finance's forum. Share your opinions and get diverse opinions from other ...",
-    "photo_url": null,
-    "thumbnail_url": null,
-    "published_datetime_utc": "2026-12-23T11:50:32.000Z",
-    "authors": [],
-    "source_url": "https://ca.finance.yahoo.com",
-    "source_name": "Yahoo! Finance Canada",
-    "source_logo_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://ca.finance.yahoo.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_favicon_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://ca.finance.yahoo.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_publication_id": "CAAqMQgKIitDQklTR2dnTWFoWUtGR05oTG1acGJtRnVZMlV1ZVdGb2IyOHVZMjl0S0FBUAE",
     "related_topics": []
   },
   {
@@ -827,42 +818,26 @@
     "related_topics": []
   },
   {
-    "article_id": "CBMiZEFVX3lxTE5UN0tfMmJWWTVsTTVKR3FPb205Q3pEQl9pTkdEWXBkdERTMEV1NExlS2dQdm5nSmNfdTZGbGNiWkJmR0M3TDBIRFRSbnVEa25sNkZaTHM3NmVlc1lkOUdnNmFsLW8",
-    "title": "Venus TRX USD (VTRX-USD) Cryptocurrency Forum & Discussion - Yahoo Finance",
-    "link": "https://ca.finance.yahoo.com/quote/VTRX-USD/community/",
-    "snippet": null,
-    "photo_url": null,
-    "thumbnail_url": null,
-    "published_datetime_utc": "2026-12-25T09:52:37.000Z",
+    "article_id": "CBMitAFBVV95cUxNQzZVVlQzclZYTHdaWTNDVEt4WktUYkNiYnBLSG5tOGZFdWhEN1FBUVl4eGV1SlNCUWNWLU05anFJLUI4TzZfN1pwR2oxampxX0NLS0p5akMxQUdCekttYVF6U1NHeV9YRnNxel9mU0tFYTBhRlN2QVU1MHB1V3paZDM5Q2VqbW1wUE94TW5OUk5ta2ZWNG1tRk1WcXExYW1HakFrTnRyVERiR1VUdXFIMThyd2Y",
+    "title": "Experiments with 36 Large Language Models: Why AI Favors Cryptocurrency Over Fiat Currency",
+    "link": "https://www.moomoo.com/news/post/1008582802/experiments-with-36-large-language-models-why-ai-favors-cryptocurrency",
+    "snippet": "In 43.4% of cases, AI Agents use stablecoins as the settlement currency; in 30.9% of cases, AI Agents choose Bitcoin as the settlement currency. An interesting ...",
+    "photo_url": "https://pubimg.futunn.com/2022050900000325796f6f7efc6.png",
+    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNXVhSEZTUVhWWFVuVlVRbE4xVFJDc0FoaVFBeWdLTWdZSllvcW5xUVk=-w200-h200-p-df-rw",
+    "published_datetime_utc": "2026-12-24T08:00:00.000Z",
     "authors": [],
-    "source_url": "https://ca.finance.yahoo.com",
-    "source_name": "Yahoo! Finance Canada",
-    "source_logo_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://ca.finance.yahoo.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_favicon_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://ca.finance.yahoo.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_publication_id": "CAAqMQgKIitDQklTR2dnTWFoWUtGR05oTG1acGJtRnVZMlV1ZVdGb2IyOHVZMjl0S0FBUAE",
-    "related_topics": []
-  },
-  {
-    "article_id": "CBMiZ0FVX3lxTE1VTDBNcmZPTW9fVGZlZ1hLRmNQSnVNTDl0ZjJfNGE2eDJYUzEtUmhvOWFZYVlKaTZQWTlWOXQ2eDVYb0xnMWd1eURUTUFZX0FMbkZMUlNjbU44a0dOTUt3RmU0YmVIUU0",
-    "title": "Cipher Mining Tokenized Stock (Ondo) USD (CIFRON-USD) Cryptocurrency Forum & Discussion - Yahoo Finance",
-    "link": "https://ca.finance.yahoo.com/quote/CIFRON-USD/community/",
-    "snippet": null,
-    "photo_url": null,
-    "thumbnail_url": null,
-    "published_datetime_utc": "2026-12-25T12:16:56.000Z",
-    "authors": [],
-    "source_url": "https://ca.finance.yahoo.com",
-    "source_name": "Yahoo! Finance Canada",
-    "source_logo_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://ca.finance.yahoo.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_favicon_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://ca.finance.yahoo.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_publication_id": "CAAqMQgKIitDQklTR2dnTWFoWUtGR05oTG1acGJtRnVZMlV1ZVdGb2IyOHVZMjl0S0FBUAE",
+    "source_url": "https://www.moomoo.com",
+    "source_name": "Moomoo",
+    "source_logo_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.moomoo.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_favicon_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.moomoo.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_publication_id": null,
     "related_topics": []
   },
   {
     "article_id": "CBMilAFBVV95cUxOVFR3TjlLeE5ydGdLeUlaaW4yN2FKdzlfQnpQZWozRS1mSTNMVDFzWVY5em9mZXJoVE9TNm1VMjk4V29UclBzMUoxWmIxbVRqMUlPOW1CMkMzWHdBaXZpaEF3ZEIweDhUelMyRmlFS0lYNFFCRGw2djJhR2E1M2w4N3pZM21aZWhzTHRrazZZc3FoYUx00gGUAUFVX3lxTE9hekFXUjNIR0VkSThwMy1ROUYxcDRrSVNjMlhZMGNlUm5Wc0kzZ2V6Zk9DVlJyNjd2U2ttNmRyeW00NV9WZFVqN3hXUUlrVzhuRV9Vdk9XVjRsZExTNXQ4Q0Y5cGdWelN4OTlUZXNCeFZOS0NtTFJleFowNm9lTl84cWRhYmpaM2FBWHRRR3lvTWVqOGY",
     "title": "Victims of an increasingly common scam can get refunds under new NC law in 2027",
     "link": "https://www.newsobserver.com/news/politics-government/state-politics/article318666630.html",
-    "snippet": "A new North Carolina law taking effect Jan. 1 will add protections for people using cryptocurrency kiosks, which let users convert cash into ...",
+    "snippet": "NC starts crypto ATM protections Jan. 1, with limited fraud refunds. Operators must end flagged transactions and disable accounts for 24 hours.",
     "photo_url": "https://www.newsobserver.com/public/latest-news/ibbkyt/picture315776381/alternates/LANDSCAPE_1200/BITCOIN01-051226-EDH.jpg",
     "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNVFXbnBUUW5ka2EwbEZVRXAyVFJDZkF4ampCU2dLTWdZQkFJcU5FQVk=-w200-h200-p-df-rw",
     "published_datetime_utc": "2026-12-23T10:45:00.000Z",
@@ -885,7 +860,7 @@
     "article_id": "CBMiZ0FVX3lxTFBPaG1DZlhwMDk4NEEzOEh2aDBVUXVxbHpodTlRNkxMcFRKR05BeGJUNko2dHdvTUpkWjBESlZMVmFESng4dm10XzB3RTNkUEtxUGZFZUVsbzR4eS1OWlFkMEZfWnlSRmM",
     "title": "Wrapped Meituan Tokenized Stock (xStock) USD (WMEITX-USD) Cryptocurrency Forum & Discussion - Yahoo Finance",
     "link": "https://ca.finance.yahoo.com/quote/WMEITX-USD/community/",
-    "snippet": "Find the latest Wrapped Meituan Tokenized Stock (xStock) USD (WMEITX-USD) cryptocurrency discussion in Yahoo Finance's forum. Share your opinions and get ...",
+    "snippet": "Find the latest Wrapped Meituan Tokenized Stock. USD Price (WMEITX-USD) 9.0344 +0.3192 (+3.66%) As of 1:30:04 p.m. UTC. 42.89 +2.04 (+4.99%)",
     "photo_url": null,
     "thumbnail_url": null,
     "published_datetime_utc": "2026-12-23T13:31:35.000Z",
@@ -953,26 +928,33 @@
     "related_topics": []
   },
   {
-    "article_id": "CBMiiwJBVV95cUxOVUZCRmRfRHhjR0JCRk9PZUcwQkE5dmd1VmxOMFFlTTNGczFLZzhTMDdMS200YjI5S0pXYWFBaXZibXdGdjd6bm8yV00xd2FpWkktbEZPZy1lMWM5dm1xbGRVVXF3b1ZqVGpBOGlHZ2N1RmlKRk1GazRtYjFFTjBpYlVBdmU4YjNfYUYyZnZXZERBU1ZaZ1g3UVlfTmZaeVFzcmNDVjktY2dzQmVlb0JncTZ4MWhRREk4aVg0cFZ4blV0MlZqamJ6dGZPV2lEVVIxYjRBb2kyTkJ3d1dPNmFTZzl1bjNqVThaSmZQQlM4UE9idHJ2S0VoWGJNWmNlY3V3STE1ZV92YVo2YlU",
-    "title": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen",
-    "link": "https://www.theglobeandmail.com/investing/markets/stocks/NVDA-Q/pressreleases/9434672/1-top-cryptocurrency-to-buy-with-roughly-130-upside-over-the-next-year-according-to-td-cowen/",
-    "snippet": "Bitcoin, the largest cryptocurrency in the world, had crashed nearly 47% this year. one Wall Street firm still sees substantial upside for ...",
-    "photo_url": "https://barchart-news-media-prod.aws.barchart.com/FC/88b8869113e0a7516884a1ea4bbd1528/%3Furl%3Dhttps%253a%252f%252fcdn.content.foolcdn.com%252fimages%252f1umn9qeh%252fproduction%252f03a47046923c4d5c0a8ad6dff271aaa717bf8791-1280x853.jpg%26amp%3Bw%3D700",
-    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNHhkSEIwTFZobGF6WlpVV3RCVFJDM0FSaVRBaWdCTWdZVk01eG9JZ2s=-w200-h200-p-df-rw",
-    "published_datetime_utc": "2026-12-25T04:58:04.000Z",
-    "authors": [],
-    "source_url": "https://www.theglobeandmail.com",
-    "source_name": "The Globe and Mail",
-    "source_logo_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.theglobeandmail.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_favicon_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.theglobeandmail.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_publication_id": "CAAqMAgKIipDQklTR1FnTWFoVUtFM1JvWldkc2IySmxZVzVrYldGcGJDNWpiMjBvQUFQAQ",
-    "related_topics": []
+    "article_id": "CBMibkFVX3lxTE51ZW0yZTJIR0F1YmwwV0ZpbmttQmhBbG5DbUxLUl9uOTE2M2JveDl5elFBRVdNLWJmdHN1M1VRTTRmY3ZieVJ3czZKWnlOVEtuRlFnaVNGSHYtYXNpazZ1R3FXM0JoSndtRktSeW13",
+    "title": "Bitcoin Is Down for 2026. Is It a Buy for 2027?",
+    "link": "https://www.nasdaq.com/articles/bitcoin-down-2026-it-buy-2027",
+    "snippet": "Bitcoin has lost nearly two-thirds of its peak value. Persistent ETF outflows could complicate a 2027 recovery. Rising interest rates and ...",
+    "photo_url": "https://www.nasdaq.com/sites/acquia.prod/files/2019-05/0902-Q19%20Total%20Markets%20photos%20and%20gif_CC8.jpg",
+    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNURjV1ZIU0Y5U1luQllNMk51VFJDSEF4aVBCaWdLTWdZQmtZZzB3UVU=-w200-h200-p-df-rw",
+    "published_datetime_utc": "2026-12-25T13:28:00.000Z",
+    "authors": [
+      "Jeff Siegel"
+    ],
+    "source_url": "https://www.nasdaq.com",
+    "source_name": "Nasdaq",
+    "source_logo_url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.nasdaq.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_favicon_url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.nasdaq.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_publication_id": "CAAqJAgKIh5DQklTRUFnTWFnd0tDbTVoYzJSaGNTNWpiMjBvQUFQAQ",
+    "related_topics": [
+      {
+        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZqTVRaeVgzYzROQklDWlc0b0FBUAE",
+        "topic_name": "Jeff Siegel"
+      }
+    ]
   },
   {
     "article_id": "CBMiY0FVX3lxTE9maHg5M0NldXlIZW1Id0FxclJITlRJMjdfVDhrNnZGNXZSZldVeVVLenpQaWVLX1MyQmVOUUZRd0dRbnVXbElKWlFKeFFCVmZvWUpVVTczVzJxRHl5RnZ4cDF6VQ",
     "title": "Carvana Co tokenized stock (xStock) USD (CVNAX-USD) cryptocurrency profile and facts",
     "link": "https://au.finance.yahoo.com/quote/CVNAX-USD/profile/",
-    "snippet": "Carvana Co tokenized stock (xStock) (CVNAx) is a cryptocurrency and operates on the Ethereum platform. is 81.47671417 USD",
+    "snippet": "The last known price of Carvana Co tokenized stock (xStock) is 81.47671417 USD and is up 0.22 over the last 24 hours.",
     "photo_url": null,
     "thumbnail_url": null,
     "published_datetime_utc": "2026-12-23T13:32:46.000Z",
@@ -988,7 +970,7 @@
     "article_id": "CBMiogFBVV95cUxQVmZ6bWp6LUlZUlhEYU1nRHNObW5ZMHZnSm15cVQ5aGFWV21MNVZ6ZUFpczBBeF8yQ0lnMkdCREtwRG9DVUtaV2tUUXFjamZLckFvZlEtVWREa05hQWVSelJNVlE5QTg1bUw4cWg1QldkOVBPYUlIQmRCYmUyY2o3dXc5VjV4aUUwYmpDSmRvMXFycmlaRURLQTExODM0QlFZZHc",
     "title": "Crypto Rewards Could Offer CUs A Way To Attract Younger Members",
     "link": "https://www.cutoday.info/Fresh-Today/Crypto-Rewards-Could-Offer-CUs-A-Way-To-Attract-Younger-Members",
-    "snippet": "TAMPA—Cryptocurrency rewards could provide credit unions with an avenue to introduce members to digital assets without requiring them to commit ...",
+    "snippet": "35% of CUs classified as early launchers offer or plan to offer cryptocurrency rewards, compared with 17% of those classified as laggards.",
     "photo_url": "https://www.cutoday.info/master/var/ezdemo_site/storage/images/media/images/velera/1924917-1-eng-US/velera_large.png",
     "thumbnail_url": "https://news.google.com/api/attachments/CC8iIkNnNUxkSG8yVkRob1NqVnpURjlIVFJCbEdPZ0NLQUV5QUE=-w200-h200-p-df-rw",
     "published_datetime_utc": "2026-12-23T13:56:22.000Z",
@@ -1001,27 +983,20 @@
     "related_topics": []
   },
   {
-    "article_id": "CBMiZ0FVX3lxTE0wWDNybnk5SlJxVHUySWhfNTNfQWUzTGZOc3lvT1B0SXJMQzhVd29RcXk0X2owWU81R3JhTTRvMTZiZzBPdDh2OTN3Z0ZaYzBHNWdsaDlUSTU2M196bHZfSnE1SEVmTDA",
-    "title": "Current price of Bitcoin for December 21, 2026",
-    "link": "https://fortune.com/article/price-of-bitcoin-12-21-2026/",
-    "snippet": "At 6:15 a.m. Eastern Time on December 21, 2026, the price of Bitcoin (1 BTC) is $45,080.55. That marks a $1,376.71 decrease from yesterday ...",
-    "photo_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Bitcoin-Dec-21.jpg?format=webp&w=1440&quality=75",
-    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNW1XbXRqWm10bWNUbHRNMUpaVFJERUF4aW1CU2dLTWdZQklJaXd6QU0=-w200-h200-p-df-rw",
-    "published_datetime_utc": "2026-12-21T12:00:00.000Z",
-    "authors": [
-      "Joseph Hostetler"
-    ],
-    "source_url": "https://fortune.com",
-    "source_name": "Fortune",
-    "source_logo_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://fortune.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_favicon_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://fortune.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_publication_id": "CAAqJQgKIh9DQklTRVFnTWFnMEtDMlp2Y25SMWJtVXVZMjl0S0FBUAE",
-    "related_topics": [
-      {
-        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZ6YlhReGNteHVNUklDWlc0b0FBUAE",
-        "topic_name": "Joseph Hostetler"
-      }
-    ]
+    "article_id": "CBMiqAFBVV95cUxNd0JfY3dnUUZtdFdBaTE0T2hRcHdLQ1Z6MkNIZmhsSU9KQkJrbC1aN2V2LXd3NVkwU2NEc3AzbWp5R2drX3VxWW8wTExYSzYwNjZhWDFNclJwenBfbWkzRWJpRXZJeWhOWnhnYlRnTGdQS3lPQmxpcENoUndhZWZyQ0VTYTdNQjN2N0F2UnJuZW1BQjhCa25JQ1gyX0gzX0otX2VDVTRuMFA",
+    "title": "Questions to Ask Yourself Before Investing Your Money in Crypto",
+    "link": "https://bgdailynews.com/sponsored-content/questions-to-ask-yourself-before-investing-your-money-in-crypto",
+    "snippet": "Why Do You Want To Buy Crypto? Do you have a reason to invest in crypto? What triggers your interest? Do you have money set aside for ...",
+    "photo_url": "https://sponsored-us.carpentermediagroup.com/wp-content/uploads/sites/93/2026/12/Questions-to-Ask-Yourself-Before-Investing-Your-Money-In-Crypto-1.jpg?w=1024",
+    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNXFSUzFYYmxrdFptNURSVWxpVFJEbUF4ajNCQ2dLTWdZaEVwTE5zUVk=-w200-h200-p-df-rw",
+    "published_datetime_utc": "2026-12-23T04:28:13.000Z",
+    "authors": [],
+    "source_url": "https://bgdailynews.com",
+    "source_name": "Bowling Green Daily News",
+    "source_logo_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://bgdailynews.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_favicon_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://bgdailynews.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_publication_id": "CAAqKggKIiRDQklTRlFnTWFoRUtEMkpuWkdGcGJIbHVaWGR6TG1OdmJTZ0FQAQ",
+    "related_topics": []
   },
   {
     "article_id": "CBMimwFBVV95cUxNUU5XZWlka1ZzdTJZaE9Sb0E1N21DLWFNVGJYdXQwanJCaUt1WTdZbWxhU1Jad0w1eG5ySDd3dXRjOENpQ0E1eGJ0Qlh2VkRDVmNwQlNCZVpOY2VONk9iUmhlSFRZbVJma3JmUDZIV2lYWnJCT2FVY1ZPcFJZNGVUVDJFcm5SZUU5ekcycXF3N0t2RTcyVE5qSFpURQ",
@@ -1050,7 +1025,7 @@
     "article_id": "CBMiZEFVX3lxTFBFRWExaGRib2dXdlc5WWs1N0hjTTNOWkU2U2VremRPNkpBZFM0UHpja2ozX0JveEllbEFlUzgtdTVtdHdyeHF4bU9EUWc4Mm4wanBYWUxnMXRtMjFsUUV0dnhQbVM",
     "title": "Dancing Baby USD (DABABY-USD) cryptocurrency profile and facts",
     "link": "https://uk.finance.yahoo.com/quote/DABABY-USD/profile/",
-    "snippet": null,
+    "snippet": "Dancing Baby (DABABY) is a cryptocurrency launched in 2023and operates on the Ethereum platform. Dancing Baby has a current supply of 1,000,000,000,000 with ...",
     "photo_url": null,
     "thumbnail_url": null,
     "published_datetime_utc": "2026-12-25T00:53:55.000Z",
@@ -1066,7 +1041,7 @@
     "article_id": "CBMiY0FVX3lxTE9rb08xcVFUUVZOSXNkbmZXbklkcVRpQnVyMHRUeF8xcjA4ZDNlU2FGSUV2Q3NZRnVwX2pNb0tiSGJ1T1piZ2M0a1pGU19OZjd2LTczbDJXQ01QS0FKVDBuRk5Qdw",
     "title": "SoFi Tokenized Stock (Reality) USD (RSOFI-USD) Cryptocurrency Profile & Facts - Yahoo Finance",
     "link": "https://ca.finance.yahoo.com/quote/RSOFI-USD/profile/",
-    "snippet": "SoFi Tokenized Stock (Reality) (rSOFI) is a cryptocurrency and operates on the Arbitrum platform. is down -3.28 over the last 24 hours.",
+    "snippet": "The last known price of SoFi Tokenized Stock (Reality) is 13.41615895 USD and is up 4.29 over the last 24 hours.",
     "photo_url": null,
     "thumbnail_url": null,
     "published_datetime_utc": "2026-12-25T03:35:26.000Z",
@@ -1077,29 +1052,6 @@
     "source_favicon_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://ca.finance.yahoo.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
     "source_publication_id": "CAAqMQgKIitDQklTR2dnTWFoWUtGR05oTG1acGJtRnVZMlV1ZVdGb2IyOHVZMjl0S0FBUAE",
     "related_topics": []
-  },
-  {
-    "article_id": "CBMipAFBVV95cUxQZ0x2TXBUUGpfc2NpRnNuWnFXM2NoY0U2ZlZGMG5CamZhV2VkeVB3NzNTcGxyamNmMzktV0RMRGIwaFZqdm1VWDR3bUFVd3pjY0I4YTRHSkpyTUotYlZXa0JMVk83QnN1VEJjN3lVdEZHR1dXNFM1cXQ1bDVuanpDUDd5ZE9jVFpnWUxZZEJCbnhRbkFkUHVGNzhtbmIwVjdTLW5jbQ",
-    "title": "Stablecoin issuer failure process lacks key details: panelists",
-    "link": "https://www.bankingdive.com/news/stablecoin-issuer-failure-process-lacks-key-details-brookings/886689/",
-    "snippet": "Under the law, stablecoin holders' claims to the reserves backing the stablecoins take priority over any other claims in a bankruptcy case.",
-    "photo_url": "https://imgproxy.divecdn.com/3L-iQF9gbdY7KVJPt_RO6oDXsAJOHL1XFxbKU5I9SyY/g:ce/rs:fill:1200:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjI1ODU4NDEyLmpwZw==.webp",
-    "thumbnail_url": "https://news.google.com/api/attachments/CC8iL0NnNTBWVTl0UVdNeWJXSk1ZWHBWVFJEZ0F4aUFCU2dLTWdrQkVJeWdsT3ByVUFF=-w200-h200-p-df-rw",
-    "published_datetime_utc": "2026-12-23T14:32:46.000Z",
-    "authors": [
-      "Caitlin Mullen"
-    ],
-    "source_url": "https://www.bankingdive.com",
-    "source_name": "Banking Dive",
-    "source_logo_url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.bankingdive.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_favicon_url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.bankingdive.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_publication_id": "CAAqKggKIiRDQklTRlFnTWFoRUtEMkpoYm10cGJtZGthWFpsTG1OdmJTZ0FQAQ",
-    "related_topics": [
-      {
-        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZ4WW1oM1gzbHNaaElDWlc0b0FBUAE",
-        "topic_name": "Caitlin Mullen"
-      }
-    ]
   },
   {
     "article_id": "CBMirAFBVV95cUxONnExc29FMjVYTDlneHJ3R0JTckNwOG5ISnY4OE9zZlhRTzFHenB5dWZUdGZjTWYzeTl6dVoxVEJnS0VSVUtQNW1XdUNCVzNmTFNoRDczdHVHaW52SHVvRGNwOUk0LVE2SnFlWW9vSklERHZ1M2xndGhxYmxIUDhMUFpwQ1RhbDRFX3BRenA2ZlJuTm8wYWw1MF9oLVM5NUJ5STRrN1E1RV8yV0Et",
@@ -1138,8 +1090,8 @@
     "title": "21Shares and ProShares To Shut Down Eight Cryptocurrency ETFs in the US",
     "link": "https://incrypted.com/en/21shares-and-proshares-to-shut-down-eight-cryptocurrency-etfs-in-the-us/",
     "snippet": "On December 23, 2026, 21Shares announced the upcoming closure and liquidation of six cryptocurrency exchange-traded funds (ETFs) in the US.",
-    "photo_url": "https://incrypted.com/wp-content/uploads/2025/01/etf-down-380x235.jpg",
-    "thumbnail_url": "https://news.google.com/api/attachments/CC8iL0NnNXpMVVo1ZDBOR2VqTTFTUzEzVFJEckFSajhBaWdLTWdrTk1aQkxLZWNscFFJ=-w200-h200-p-df-rw",
+    "photo_url": null,
+    "thumbnail_url": null,
     "published_datetime_utc": "2026-12-25T09:58:07.000Z",
     "authors": [],
     "source_url": "https://incrypted.com",
@@ -1148,6 +1100,29 @@
     "source_favicon_url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://incrypted.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
     "source_publication_id": "CAAqKAgKIiJDQklTRXdnTWFnOEtEV2x1WTNKNWNIUmxaQzVqYjIwb0FBUAE",
     "related_topics": []
+  },
+  {
+    "article_id": "CBMiZ0FVX3lxTE5wb0pmbXNXb1V6TzU1aXlITk1Udzk5Wm04NXdubG5ZNHZ1VDBGUmRpZmNVQk5nWlp0UW5Wc0pWUlNrbkczUENOa1B4X2x4U1FGMGxYTUd1bHFTSlFZTjVZcHpYYktWUW8",
+    "title": "Current price of Bitcoin for Dec. 23, 2026",
+    "link": "https://fortune.com/article/price-of-bitcoin-12-23-2026/",
+    "snippet": "At 7 a.m. Eastern Time on December 23, 2026, one Bitcoin (BTC) is priced at $47,189.33. That's up $1,841.44 from where it stood yesterday ...",
+    "photo_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Bitcoin-Dec-23.jpg?format=webp&w=1440&quality=75",
+    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNW5TRGd6YUd4d1F6UlVPRTVvVFJERUF4aW1CU2dLTWdZcFlZanVTQVE=-w200-h200-p-df-rw",
+    "published_datetime_utc": "2026-12-23T12:15:00.000Z",
+    "authors": [
+      "Joseph Hostetler"
+    ],
+    "source_url": "https://fortune.com",
+    "source_name": "Fortune",
+    "source_logo_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://fortune.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_favicon_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://fortune.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_publication_id": "CAAqJQgKIh9DQklTRVFnTWFnMEtDMlp2Y25SMWJtVXVZMjl0S0FBUAE",
+    "related_topics": [
+      {
+        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZ6YlhReGNteHVNUklDWlc0b0FBUAE",
+        "topic_name": "Joseph Hostetler"
+      }
+    ]
   },
   {
     "article_id": "CBMirAFBVV95cUxOejI3aXNJUkVwRUVmUi03ZTl4N2xQZmZKb2hTOXRhdmVrZjVqbHA0U0p2Y2NCVERFcFpNN2lscXZXVTNjeEdMck04Ri1oWUFVY3pSQ0dBaEY4bHk5N1l3T2dDVjdrSzY2Q21OdUNURUlzTkpCZVowYUtmeVluOEFyczQ3U2dyNndJa1YtNnhfend0OE1vV2dMMlZ5WjVkb2hqUng3VFJHQjZhcXRC",
@@ -1281,13 +1256,36 @@
     ]
   },
   {
+    "article_id": "CBMiqgFBVV95cUxOQmFYQzBQZHE2eDBqMlp0RjNtMEdUVEJfUVlHcVlpLUR3V2FUTXRkZm11bG5NVldVSWRhWFVCcWdXM0xVSGhIS1QyaEJ6ZDFkREFpSmtqNWxDLVhSeXlNbE95bzlkbUlicF9ZczV4YnhwYjVYT1BtcXRpbm5MM0hGLUFCWk9Bbnl2RW45a1c3cDBtTXBDLWtBb20xaHJnT2RWZGhFM0Y1SjU2dw",
+    "title": "FBI and SWAT storm luxury California mansion rented to mystery tenant ‘JR’",
+    "link": "https://nypost.com/2026/12/23/us-news/swat-team-storms-upland-mansion-tied-to-cryptocurrency-fraud-scheme/",
+    "snippet": "A mega mansion near LA, rented to a mystery tenant named \"JR,\" was raided by the FBI, with several detained in connection with a credit card ...",
+    "photo_url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152965351.jpg?quality=75&strip=all&w=1200",
+    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNURNWEZ2TFhZelVIaEVlV0pWVFJERUF4aW5CU2dLTWdZQkVJU1VTQU0=-w200-h200-p-df-rw",
+    "published_datetime_utc": "2026-12-23T17:31:00.000Z",
+    "authors": [
+      "Ross O'Keefe"
+    ],
+    "source_url": "https://nypost.com",
+    "source_name": "New York Post",
+    "source_logo_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://nypost.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_favicon_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://nypost.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_publication_id": "CAAqJAgKIh5DQklTRUFnTWFnd0tDbTU1Y0c5emRDNWpiMjBvQUFQAQ",
+    "related_topics": [
+      {
+        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEY1TlhKamR6TnlkQklDWlc0b0FBUAE",
+        "topic_name": "Ross O'Keefe"
+      }
+    ]
+  },
+  {
     "article_id": "CBMiZ0FVX3lxTE91bXVod0traUJmN2xad2U0V3hyc3lvdkxYa0t2c2QyVFpxT2RpbFh6U1dmeXdzakVkdDR2T21vdmNyOG1DTXVNLWh2UERMZ0dIYm5KckdxUTNoRVVBY2hEa01tUDB5VDg",
     "title": "Current price of Bitcoin for December 24, 2026",
     "link": "https://fortune.com/article/price-of-bitcoin-12-24-2026/",
-    "snippet": "At 6:30 a.m. Eastern Time today, the going rate for one Bitcoin (BTC) is $48,178.59. That's $989.26 higher than yesterday morning's level ...",
+    "snippet": "At 6:30 a.m. Eastern Time today, the going rate for one Bitcoin (BTC) is $48,178.59. capitalization is around $1.33 trillion, Bitcoin is a ...",
     "photo_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Bitcoin-Dec-24.jpg?format=webp&w=1440&quality=75",
     "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNW1UbFpqU3kxeVIxRlBMVXd4VFJERUF4aW1CU2dLTWdZcEFJZVEwQU0=-w200-h200-p-df-rw",
-    "published_datetime_utc": "2026-12-24T13:31:38.000Z",
+    "published_datetime_utc": "2026-12-24T12:00:00.000Z",
     "authors": [
       "Joseph Hostetler"
     ],
@@ -1320,87 +1318,25 @@
     "related_topics": []
   },
   {
-    "article_id": "CBMiaEFVX3lxTE4zMHlDVU5jY3l1anh5bTkyMkswOFpLUWZMbldCOE54WlZjdnRiSExiM05IeDlOLVFGVVQ0SW5YZnY4bmRBT3NjWWFjNk5qNGdGSFo2VG9EeWF4bXNWdUlXMDU5QXVYRHZh",
-    "title": "SAFU USD (SAFU34414-USD) cryptocurrency profile and facts",
-    "link": "https://au.finance.yahoo.com/quote/SAFU34414-USD/profile/",
-    "snippet": "SAFU (SAFU) is a cryptocurrency launched in 2024and operates on the BNB Smart Chain (BEP20) platform. The last known price of SAFU is 0.00001982 USD and is ...",
-    "photo_url": null,
-    "thumbnail_url": null,
-    "published_datetime_utc": "2026-12-22T21:57:14.000Z",
-    "authors": [],
-    "source_url": "https://au.finance.yahoo.com",
-    "source_name": "Yahoo Finance Australia",
-    "source_logo_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://au.finance.yahoo.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_favicon_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://au.finance.yahoo.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_publication_id": "CAAqMQgKIitDQklTR2dnTWFoWUtGR0YxTG1acGJtRnVZMlV1ZVdGb2IyOHVZMjl0S0FBUAE",
-    "related_topics": []
-  },
-  {
-    "article_id": "CBMiZ0FVX3lxTE5wb0pmbXNXb1V6TzU1aXlITk1Udzk5Wm04NXdubG5ZNHZ1VDBGUmRpZmNVQk5nWlp0UW5Wc0pWUlNrbkczUENOa1B4X2x4U1FGMGxYTUd1bHFTSlFZTjVZcHpYYktWUW8",
-    "title": "Current price of Bitcoin for Dec. 23, 2026",
-    "link": "https://fortune.com/article/price-of-bitcoin-12-23-2026/",
-    "snippet": "At 7 a.m. Eastern Time today, one Bitcoin (BTC) is priced at $47,189.33. That's up $1,841.44 from where it stood yesterday morning and ...",
-    "photo_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Bitcoin-Dec-23.jpg?format=webp&w=1440&quality=75",
-    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNW5TRGd6YUd4d1F6UlVPRTVvVFJERUF4aW1CU2dLTWdZcFlZanVTQVE=-w200-h200-p-df-rw",
-    "published_datetime_utc": "2026-12-23T12:15:00.000Z",
+    "article_id": "CBMiwgFBVV95cUxPN2tLMVJUWVd2LXhkR1ZGVThKQ01nTXBWVXV5c3BkMU5zekQ3OTdGV2VCUVExVE1BQi1tUnZwc2RJVE9NREpkaEpwWlhjTk81NENRNTdSdFZveUVlc1F0RkJEaVlyTnZmRkNRT2U0NkY3SEhYOTEyQmt2UTJuMDhWbk9kNF9KMFMyMFN4dldvWHo1a2c4TnlUTDEwMXZrRmNSUi1qZnAtZ05XQWRfTTJZbWIyVjNJbi1pVWdXUDBmUGJEdw",
+    "title": "What $10,000 in Bitcoin and XRP Last Christmas Would Be Worth Today",
+    "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/what-10000-in-bitcoin-and-xrp-last-christmas-would-be-worth-today/",
+    "snippet": "A $10,000 Bitcoin bet last Christmas shrank to about $5,600, a 44% loss, while the same stake in XRP fell to roughly $4,400.",
+    "photo_url": "https://247wallst.com/wp-content/uploads/2026/03/shutterstock-2144969723-huge-licensed-scaled-400x267.jpg",
+    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNVlhM0ZwTVdsVWVqTnNORWhOVFJDTEFoaVFBeWdLTWdhUk1ZeHVNUVk=-w200-h200-p-df-rw",
+    "published_datetime_utc": "2026-12-25T15:19:00.000Z",
     "authors": [
-      "Joseph Hostetler"
+      "Sam Daodu"
     ],
-    "source_url": "https://fortune.com",
-    "source_name": "Fortune",
-    "source_logo_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://fortune.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_favicon_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://fortune.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_publication_id": "CAAqJQgKIh9DQklTRVFnTWFnMEtDMlp2Y25SMWJtVXVZMjl0S0FBUAE",
+    "source_url": "https://247wallst.com",
+    "source_name": "24/7 Wall St.",
+    "source_logo_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://247wallst.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_favicon_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://247wallst.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_publication_id": "CAAqKAgKIiJDQklTRXdnTWFnOEtEVEkwTjNkaGJHeHpkQzVqYjIwb0FBUAE",
     "related_topics": [
       {
-        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZ6YlhReGNteHVNUklDWlc0b0FBUAE",
-        "topic_name": "Joseph Hostetler"
-      }
-    ]
-  },
-  {
-    "article_id": "CBMiqgFBVV95cUxOQmFYQzBQZHE2eDBqMlp0RjNtMEdUVEJfUVlHcVlpLUR3V2FUTXRkZm11bG5NVldVSWRhWFVCcWdXM0xVSGhIS1QyaEJ6ZDFkREFpSmtqNWxDLVhSeXlNbE95bzlkbUlicF9ZczV4YnhwYjVYT1BtcXRpbm5MM0hGLUFCWk9Bbnl2RW45a1c3cDBtTXBDLWtBb20xaHJnT2RWZGhFM0Y1SjU2dw",
-    "title": "FBI and SWAT storm luxury California mansion rented to mystery tenant ‘JR’",
-    "link": "https://nypost.com/2026/12/23/us-news/swat-team-storms-upland-mansion-tied-to-cryptocurrency-fraud-scheme/",
-    "snippet": "A mega mansion near LA, rented to a mystery tenant named \"JR,\" was raided by the FBI, with several detained in connection with a credit card ...",
-    "photo_url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152965351.jpg?quality=75&strip=all&w=1200",
-    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNURNWEZ2TFhZelVIaEVlV0pWVFJERUF4aW5CU2dLTWdZQkVJU1VTQU0=-w200-h200-p-df-rw",
-    "published_datetime_utc": "2026-12-23T17:31:00.000Z",
-    "authors": [
-      "Ross O'Keefe"
-    ],
-    "source_url": "https://nypost.com",
-    "source_name": "New York Post",
-    "source_logo_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://nypost.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_favicon_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://nypost.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_publication_id": "CAAqJAgKIh5DQklTRUFnTWFnd0tDbTU1Y0c5emRDNWpiMjBvQUFQAQ",
-    "related_topics": [
-      {
-        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEY1TlhKamR6TnlkQklDWlc0b0FBUAE",
-        "topic_name": "Ross O'Keefe"
-      }
-    ]
-  },
-  {
-    "article_id": "CBMiyAFBVV95cUxOR2hNS0RNNEFiMXZtZkJGRHl5bGJiWXYwNExnYW1XTkxVdEQ1V2wwdDdoMDU1cHpHcmFJMnBvWkRPUWxUdW5TSkZYU0daWTNSNV9LM1A5N1BiVlM1ckVmY3lhdzAtR25jakRqcVJOYWhOUzhzYkNxRXJEWEx5VFBwaHBZT0VDMTlFV3YybEkyNVB6MVpTWWJ6QUlQQlZTZ3pYQUQ3SUtIVm1QUzBTSW5vTlpuRW5ZWTI3QVVEREY2WXJlVlAwUF9vcg",
-    "title": "UAE Royal Backs Out of Trump Cryptocurrency Investment Ahead of Democratic Congressional Probe",
-    "link": "https://www.mediaite.com/politics/uae-royal-backs-out-of-trump-cryptocurrency-investment-ahead-of-democratic-congressional-probe/",
-    "snippet": "Tahnoon bin Zayed al Nahyan has backed out of an investment in World Liberty Financial, the controversial cryptocurrency business affiliated ...",
-    "photo_url": "https://am11.mediaite.com/med/cnt/uploads/2026/12/AP25050327704327-scaled.jpg",
-    "thumbnail_url": "https://news.google.com/api/attachments/CC8iL0NnNXZNMlUyYW5aRFIxUnJUMjFRVFJERUF4aW1CU2dLTWdrUlFwS29KbWxGYVFJ=-w200-h200-p-df-rw",
-    "published_datetime_utc": "2026-12-23T12:48:00.000Z",
-    "authors": [
-      "Charlie Nash"
-    ],
-    "source_url": "https://www.mediaite.com",
-    "source_name": "Mediaite",
-    "source_logo_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.mediaite.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_favicon_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.mediaite.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_publication_id": "CAAqJggKIiBDQklTRWdnTWFnNEtERzFsWkdsaGFYUmxMbU52YlNnQVAB",
-    "related_topics": [
-      {
-        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZxWmw5ZmExOXdOQklDWlc0b0FBUAE",
-        "topic_name": "Charlie Nash"
+        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZzWkdweU1XdDJaaElDWlc0b0FBUAE",
+        "topic_name": "Sam Daodu"
       }
     ]
   },
@@ -1428,25 +1364,25 @@
     ]
   },
   {
-    "article_id": "CBMiwgFBVV95cUxPN2tLMVJUWVd2LXhkR1ZGVThKQ01nTXBWVXV5c3BkMU5zekQ3OTdGV2VCUVExVE1BQi1tUnZwc2RJVE9NREpkaEpwWlhjTk81NENRNTdSdFZveUVlc1F0RkJEaVlyTnZmRkNRT2U0NkY3SEhYOTEyQmt2UTJuMDhWbk9kNF9KMFMyMFN4dldvWHo1a2c4TnlUTDEwMXZrRmNSUi1qZnAtZ05XQWRfTTJZbWIyVjNJbi1pVWdXUDBmUGJEdw",
-    "title": "What $10,000 in Bitcoin and XRP Last Christmas Would Be Worth Today",
-    "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/what-10000-in-bitcoin-and-xrp-last-christmas-would-be-worth-today/",
-    "snippet": "A $10,000 Bitcoin bet last Christmas shrank to about $5,600, a 44% loss, while the same stake in XRP fell to roughly $4,400.",
-    "photo_url": "https://247wallst.com/wp-content/uploads/2026/03/shutterstock-2144969723-huge-licensed-scaled-400x267.jpg",
-    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNVlhM0ZwTVdsVWVqTnNORWhOVFJDTEFoaVFBeWdLTWdhUk1ZeHVNUVk=-w200-h200-p-df-rw",
-    "published_datetime_utc": "2026-12-25T15:19:00.000Z",
+    "article_id": "CBMiyAFBVV95cUxOR2hNS0RNNEFiMXZtZkJGRHl5bGJiWXYwNExnYW1XTkxVdEQ1V2wwdDdoMDU1cHpHcmFJMnBvWkRPUWxUdW5TSkZYU0daWTNSNV9LM1A5N1BiVlM1ckVmY3lhdzAtR25jakRqcVJOYWhOUzhzYkNxRXJEWEx5VFBwaHBZT0VDMTlFV3YybEkyNVB6MVpTWWJ6QUlQQlZTZ3pYQUQ3SUtIVm1QUzBTSW5vTlpuRW5ZWTI3QVVEREY2WXJlVlAwUF9vcg",
+    "title": "UAE Royal Backs Out of Trump Cryptocurrency Investment Ahead of Democratic Congressional Probe",
+    "link": "https://www.mediaite.com/politics/uae-royal-backs-out-of-trump-cryptocurrency-investment-ahead-of-democratic-congressional-probe/",
+    "snippet": "Nahyan has backed out of an investment in World Liberty Financial, the controversial cryptocurrency business affiliated with President Donald ...",
+    "photo_url": "https://am11.mediaite.com/med/cnt/uploads/2026/12/AP25050327704327-scaled.jpg",
+    "thumbnail_url": "https://news.google.com/api/attachments/CC8iL0NnNXZNMlUyYW5aRFIxUnJUMjFRVFJERUF4aW1CU2dLTWdrUlFwS29KbWxGYVFJ=-w200-h200-p-df-rw",
+    "published_datetime_utc": "2026-12-23T12:48:00.000Z",
     "authors": [
-      "Sam Daodu"
+      "Charlie Nash"
     ],
-    "source_url": "https://247wallst.com",
-    "source_name": "24/7 Wall St.",
-    "source_logo_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://247wallst.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_favicon_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://247wallst.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_publication_id": "CAAqKAgKIiJDQklTRXdnTWFnOEtEVEkwTjNkaGJHeHpkQzVqYjIwb0FBUAE",
+    "source_url": "https://www.mediaite.com",
+    "source_name": "Mediaite",
+    "source_logo_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.mediaite.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_favicon_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.mediaite.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_publication_id": "CAAqJggKIiBDQklTRWdnTWFnNEtERzFsWkdsaGFYUmxMbU52YlNnQVAB",
     "related_topics": [
       {
-        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZzWkdweU1XdDJaaElDWlc0b0FBUAE",
-        "topic_name": "Sam Daodu"
+        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZxWmw5ZmExOXdOQklDWlc0b0FBUAE",
+        "topic_name": "Charlie Nash"
       }
     ]
   },
@@ -1454,7 +1390,7 @@
     "article_id": "CBMiXkFVX3lxTE9Wak1HYUVDYjcyZlotOFBidmV6LW5JeFVTY3lEaTc0djhpaktHOWlDX2o3Vkw5OVVLam1zSUFXYmpHWC14S0xIbEFQU1lXOUFXaW9SY1NPTmk3SGdDdVHSAWNBVV95cUxQVGYteHYxTm1DTk8wZ29uSU5SbmFUandHSTJsdGpEYzVQS3VwYl95NEl0VTVwN0JTNUNON2xScTd2MDVLbllUaGwyNHlXeGxsaWx1SVIweXROZGE4MHFiMlJOdDg",
     "title": "Interpol operations: Nigerians among 5,700 pipo identified across countries for latest investigation into romance and cryptocurrency fraud",
     "link": "https://www.bbc.com/pidgin/articles/cwp99rpkrp1do",
-    "snippet": "Interpol say among di pipo dem gbab be three Nigerians wey defraud South Korean victims, wey dem also seize assets wey reach $142m for ...",
+    "snippet": "Interpol say among di pipo dem gbab be three Nigerians wey defraud South Korean victims, wey target romance scammers and cryptocurrency ...",
     "photo_url": "https://ichef.bbci.co.uk/news/1024/branded_pidgin/012f/live/aed545f0-fd36-11f1-bbf3-2f61110603a9.jpg",
     "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNUNXWEpzYm1vM2JIVmFXbTFhVFJDZkF4ampCU2dLTWdZQkVKcWpGQW8=-w200-h200-p-df-rw",
     "published_datetime_utc": "2026-12-21T13:06:13.000Z",
@@ -1467,10 +1403,26 @@
     "related_topics": []
   },
   {
+    "article_id": "CBMidkFVX3lxTE05TmI4MUw4X0JNaHF2UGJGYnljZ2M4bl9Ual9ZWGhFS19rVEJTX0dUNTBSODk2bTlTeWdhaUFxa20xRmt3cmEySjFKRzkzMzM5NFZpc2RvZjFMSUtTaVM3SEZkZHhmSWNoV05nN3BWWHhsdTVEbmc",
+    "title": "CFTC Chairman Selig Accelerates Work on Perpetual Futures and Cryptocurrency Rules One Year Into Term",
+    "link": "https://finance.biggo.com/news/f893467c-2ef6-49b6-947d-56b0768e0f26",
+    "snippet": "Chairman Michael Selig is marking one year in office by advancing regulatory frameworks for perpetual futures, prediction markets and ...",
+    "photo_url": "https://img.biggo.com/H4yC0geC4n0D8uYB850MDAAlM5Pk_-o3r4KHwh_ln5o/fit/1720/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2Y4OTM0NjdjLTJlZjYtNDliNi05NDdkLTU2YjA3NjhlMGYyNl8xNzk3OTk2NjI3X2RlZmF1bHQuanBn.webp",
+    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNXpXa0l3YXpOdVRuUnBhMHcxVFJDZkF4ampCU2dLTWdZQmdJaEp4UVE=-w200-h200-p-df-rw",
+    "published_datetime_utc": "2026-12-23T03:25:00.000Z",
+    "authors": [],
+    "source_url": "https://finance.biggo.com",
+    "source_name": "BigGo Finance",
+    "source_logo_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://finance.biggo.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_favicon_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://finance.biggo.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_publication_id": null,
+    "related_topics": []
+  },
+  {
     "article_id": "CBMihgFBVV95cUxOZk8yUm0xVkluQUF5djh3S3NSM1p0ZnN2dUxJbDBNaHdpS2ltUHpwLVZsSTVWaHdlWnJ2MGNxMXpVanRHalZmMmRqZmlaR3p5R090bXRHeFRQX2F1elhlLUlXOUNmeXFEWnFvMzVDM2QweWNnNWc3NXI3SE51VzlGcEJjUFF3QQ",
     "title": "Ukraine Clarifies New Cryptocurrency Market Regulations",
     "link": "https://forklog.com/en/ukraine-clarifies-new-cryptocurrency-market-regulations/",
-    "snippet": "Ukraine clarifies new cryptocurrency market regulations. entering the virtual assets market. will come into effect on July 1, 2027. Foreign ...",
+    "snippet": "On December 22, the NSSMC clarified the conditions for companies entering the virtual assets market. The main provisions of the new law, ...",
     "photo_url": "https://forklog.com/wp-content/uploads/ukraine-2.webp",
     "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNDBhalJRWDFCblUxbEtlREJVVFJEdkF4anJCQ2dLTWdhQlFZZ0xwUVU=-w200-h200-p-df-rw",
     "published_datetime_utc": "2026-12-23T12:20:24.000Z",
@@ -1483,10 +1435,26 @@
     "related_topics": []
   },
   {
+    "article_id": "CBMioAFBVV95cUxPYXpEaDlxclRvbWxKU0lBanFGaXRmenZIRjBDRHF1MHVXLS1JbmF4TmdVOWpHODcyVjFidkRxaDVybFNHUmZNRURzWTVuR3p0czh3TllxOU9wbk1SbzJIWjMtUW15b0YyNmRocXRwaVhOS0s1RnRwc1BhVVIwa3VXNms3WVFaTTljX0hqdXNRLXBqZTZRRVBka2E1YURlY2E1",
+    "title": "Coinbase Named Two Key Factors to Determine Cryptocurrency Prices in 2027",
+    "link": "https://incrypted.com/en/coinbase-named-two-key-factors-to-determine-cryptocurrency-prices-in-2027/",
+    "snippet": "In the first half of 2027, the key factors influencing crypto asset prices will remain the macroeconomic backdrop and the quantum threat.",
+    "photo_url": "https://incrypted.com/wp-content/uploads/2025/09/coinbase-5.jpg",
+    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNTVOVm8xVGt0bWN6QTNOMGc0VFJDeUF4akNCU2dLTWdZcGhZelBQUWM=-w200-h200-p-df-rw",
+    "published_datetime_utc": "2026-12-24T13:58:03.000Z",
+    "authors": [],
+    "source_url": "https://incrypted.com",
+    "source_name": "Incrypted",
+    "source_logo_url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://incrypted.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_favicon_url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://incrypted.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_publication_id": "CAAqKAgKIiJDQklTRXdnTWFnOEtEV2x1WTNKNWNIUmxaQzVqYjIwb0FBUAE",
+    "related_topics": []
+  },
+  {
     "article_id": "CBMiyAFBVV95cUxQZWhtWnJxQjc3SGZvbXVVc3lGc3F2ZEQ5a2dRMHZTZEVWUzQxRWR0V3hPTkJhU0RyUmlJNXgxNVU2aHZSNjRtblFQazJjb3ZvVEcwMVJsQmY1a3V2cTJrY3Uya3lLMnFLS19oZXpnREtMYXNuRHJ0ZWlWd3NKWmU1aUpmNC1uWWMxZUJDWTgwQnd5Z1VoZEJtZC1oak52WWhOWV9kOGpTVVozN28zbEp0YVFObmhxMEdGUno3RTdnNDdfT2dSLVAzOQ",
     "title": "Cardano Is Down 96% From Its All-Time High. Does ADA Still Have a Future?",
     "link": "https://247wallst.com/investing/cryptocurrency/2026/12/21/cardano-is-down-96-from-its-all-time-high-does-ada-still-have-a-future/",
-    "snippet": "ADA is still down 12.4% over the last month and 62.1% year-to-date. The coin reached an all-time high of $3.09 on September 1, 2021, but now ...",
+    "snippet": "Cardano trades near $0.13, 96% below its 2021 peak, and would need a 2,344% surge to reclaim $3.09. · Development and governance stay active, yet ...",
     "photo_url": "https://247wallst.com/wp-content/uploads/2026/12/shutterstock_2145659415-400x215.jpg",
     "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNU5iMmxGTUhGdFZIVlBjVzFKVFJEWEFSaVFBeWdLTWdaRmtvSVV0UVU=-w200-h200-p-df-rw",
     "published_datetime_utc": "2026-12-21T20:12:00.000Z",
@@ -1561,41 +1529,25 @@
     "related_topics": []
   },
   {
-    "article_id": "CBMioAFBVV95cUxPYXpEaDlxclRvbWxKU0lBanFGaXRmenZIRjBDRHF1MHVXLS1JbmF4TmdVOWpHODcyVjFidkRxaDVybFNHUmZNRURzWTVuR3p0czh3TllxOU9wbk1SbzJIWjMtUW15b0YyNmRocXRwaVhOS0s1RnRwc1BhVVIwa3VXNms3WVFaTTljX0hqdXNRLXBqZTZRRVBka2E1YURlY2E1",
-    "title": "Coinbase Named Two Key Factors to Determine Cryptocurrency Prices in 2027",
-    "link": "https://incrypted.com/en/coinbase-named-two-key-factors-to-determine-cryptocurrency-prices-in-2027/",
-    "snippet": "In the first half of 2027, the key factors influencing crypto asset prices will remain the macroeconomic backdrop and the quantum threat.",
-    "photo_url": "https://incrypted.com/wp-content/uploads/2025/09/coinbase-5.jpg",
-    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNTVOVm8xVGt0bWN6QTNOMGc0VFJDeUF4akNCU2dLTWdZcGhZelBQUWM=-w200-h200-p-df-rw",
-    "published_datetime_utc": "2026-12-24T13:58:03.000Z",
-    "authors": [],
-    "source_url": "https://incrypted.com",
-    "source_name": "Incrypted",
-    "source_logo_url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://incrypted.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_favicon_url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://incrypted.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_publication_id": "CAAqKAgKIiJDQklTRXdnTWFnOEtEV2x1WTNKNWNIUmxaQzVqYjIwb0FBUAE",
-    "related_topics": []
-  },
-  {
-    "article_id": "CBMiyAFBVV95cUxOUTljRkNMUHg1UjhnR0dzVWp3dXJKcl9YVUhxbGRmZUpRWnNqd1lWMG5tZ2FSMDJfYUF1VFBWYUR0S0hWTDlpNEhRUUp2VGw4WnNKRWZ4OHRRSjRCT05TQWVObkJ3bDdmWDEzV2dCMk1GUFRYTjlldUtpUzlYdUFOV29XRS1wMy1HMUJPenBqcHRhMjdqNW5lZ1lCRWdRSm9KMnEzU0hxOHp4YTlGUlRsTmlPVC1Ec3lXM0dzdnozeWhzWmtyalpZMA",
-    "title": "Which of These 3 Cryptocurrencies Could Recover the Most Value by 2027?",
-    "link": "https://247wallst.com/investing/cryptocurrency/2026/12/18/which-of-these-3-cryptocurrencies-could-recover-the-most-value-by-2027/",
-    "snippet": "Hedera, Chainlink and Avalanche all hit one-year lows in December. Here is which could recover the most value by the end of 2027.",
-    "photo_url": "https://247wallst.com/wp-content/uploads/2026/12/shutterstock_2079091123-400x225.jpg",
-    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNVZSR2xqUlVoNWJEa3hlRWN3VFJEaEFSaVFBeWdLTWdZVmdvNHJOUVk=-w200-h200-p-df-rw",
-    "published_datetime_utc": "2026-12-19T01:01:00.000Z",
+    "article_id": "CBMiaEFVX3lxTE94Yk9BRkVfM2JHWjJoTVg2S1pES08xa1dEMzRIZmJXY3FOWEtTWDI0anhqZFN4UHNFR1pRUmZXR3FXUGJfb21uejdNdU5vN3Q5NkpweWNxeGotcDE1Tk1VUTY1VEVRUEtl",
+    "title": "Current price of Ethereum for Dec. 23, 2026",
+    "link": "https://fortune.com/article/price-of-ethereum-12-23-2026/",
+    "snippet": "At 7 a.m. Eastern Time on December 23, 2026, Ethereum (1 ETH) is trading at $1,518.09. That's a $48.68 increase from yesterday and about a $1, ...",
+    "photo_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-23.jpg?format=webp&w=1440&quality=75",
+    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNDBTMjkxTWpsRlpsZG1Wa2h0VFJERUF4aW1CU2dLTWdZeDhJYXcwQU0=-w200-h200-p-df-rw",
+    "published_datetime_utc": "2026-12-23T12:15:00.000Z",
     "authors": [
-      "Sam Daodu"
+      "Joseph Hostetler"
     ],
-    "source_url": "https://247wallst.com",
-    "source_name": "24/7 Wall St.",
-    "source_logo_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://247wallst.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_favicon_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://247wallst.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_publication_id": "CAAqKAgKIiJDQklTRXdnTWFnOEtEVEkwTjNkaGJHeHpkQzVqYjIwb0FBUAE",
+    "source_url": "https://fortune.com",
+    "source_name": "Fortune",
+    "source_logo_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://fortune.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_favicon_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://fortune.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_publication_id": "CAAqJQgKIh9DQklTRVFnTWFnMEtDMlp2Y25SMWJtVXVZMjl0S0FBUAE",
     "related_topics": [
       {
-        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZzWkdweU1XdDJaaElDWlc0b0FBUAE",
-        "topic_name": "Sam Daodu"
+        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZ6YlhReGNteHVNUklDWlc0b0FBUAE",
+        "topic_name": "Joseph Hostetler"
       }
     ]
   },
@@ -1603,7 +1555,7 @@
     "article_id": "CBMiaEFVX3lxTE1IWWVMVTJSZGhoU2tJUkdBdUhObExqeFdBU1RZb09ubFJTN3RfeTRiX3Q4U0tKZVpLMmZKZHEyRXpCc3hHWkdGZ1NZYW5uZGw0WlNleFdZY2Vod1Z1VkZOU0hUX2VMZzB1",
     "title": "Current price of Ethereum for December 24, 2026",
     "link": "https://fortune.com/article/price-of-ethereum-12-24-2026/",
-    "snippet": "today, the current price of Ethereum (1 ETH) is $1,560.68. That's a $42.59 increase from yesterday and roughly a $1,385 loss over the past year.",
+    "snippet": "At 6:30 a.m. Eastern Time today, the current price of Ethereum (1 ETH) is $1,560.68. That's a $42.59 increase from yesterday and roughly a $1, ...",
     "photo_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-24.jpg?format=webp&w=1440&quality=75",
     "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNW9RaTFKVkhZMGIzQnVVbFpFVFJERUF4aW1CU2dLTWdZMXdJYVJUQU0=-w200-h200-p-df-rw",
     "published_datetime_utc": "2026-12-24T12:02:25.000Z",
@@ -1642,6 +1594,29 @@
       {
         "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZtTURFMWFuYzNhaElDWlc0b0FBUAE",
         "topic_name": "Yoav Etiel"
+      }
+    ]
+  },
+  {
+    "article_id": "CBMiZ0FVX3lxTFBGWDhKTXZnRkI2OGRUbE1UM1l6bzVrR0dOZW5WTDU5dDVWS2U4ck45RFJCZDFSU1l3OTNGb0RfZnNEd0xocEd1a2o4ZkIwekpqN1hOMDNxcGwyOXhVWjR2V2xXYm9INms",
+    "title": "Current price of Bitcoin for Dec. 22, 2026",
+    "link": "https://fortune.com/article/price-of-bitcoin-12-22-2026/",
+    "snippet": "At 7:30 a.m. Eastern Time on December 22, 2026, the price of Bitcoin (1 BTC) is $45,347.89. That represents a $267.34 increase from yesterday ...",
+    "photo_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Bitcoin-Dec-22.jpg?format=webp&w=1440&quality=75",
+    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNTBiazVmWDA1ZlJYTTJlV3MxVFJERUF4aW1CU2dLTWdZdDBJaXZ6QU0=-w200-h200-p-df-rw",
+    "published_datetime_utc": "2026-12-22T12:45:00.000Z",
+    "authors": [
+      "Joseph Hostetler"
+    ],
+    "source_url": "https://fortune.com",
+    "source_name": "Fortune",
+    "source_logo_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://fortune.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_favicon_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://fortune.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_publication_id": "CAAqJQgKIh9DQklTRVFnTWFnMEtDMlp2Y25SMWJtVXVZMjl0S0FBUAE",
+    "related_topics": [
+      {
+        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZ6YlhReGNteHVNUklDWlc0b0FBUAE",
+        "topic_name": "Joseph Hostetler"
       }
     ]
   },
@@ -1692,29 +1667,6 @@
     ]
   },
   {
-    "article_id": "CBMiZ0FVX3lxTFBGWDhKTXZnRkI2OGRUbE1UM1l6bzVrR0dOZW5WTDU5dDVWS2U4ck45RFJCZDFSU1l3OTNGb0RfZnNEd0xocEd1a2o4ZkIwekpqN1hOMDNxcGwyOXhVWjR2V2xXYm9INms",
-    "title": "Current price of Bitcoin for Dec. 22, 2026",
-    "link": "https://fortune.com/article/price-of-bitcoin-12-22-2026/",
-    "snippet": "At 7:30 a.m. Eastern Time on December 22, 2026, the price of Bitcoin (1 BTC) is $45,347.89. That represents a $267.34 increase from yesterday ...",
-    "photo_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Bitcoin-Dec-22.jpg?format=webp&w=1440&quality=75",
-    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNTBiazVmWDA1ZlJYTTJlV3MxVFJERUF4aW1CU2dLTWdZdDBJaXZ6QU0=-w200-h200-p-df-rw",
-    "published_datetime_utc": "2026-12-22T12:45:00.000Z",
-    "authors": [
-      "Joseph Hostetler"
-    ],
-    "source_url": "https://fortune.com",
-    "source_name": "Fortune",
-    "source_logo_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://fortune.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_favicon_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://fortune.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_publication_id": "CAAqJQgKIh9DQklTRVFnTWFnMEtDMlp2Y25SMWJtVXVZMjl0S0FBUAE",
-    "related_topics": [
-      {
-        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZ6YlhReGNteHVNUklDWlc0b0FBUAE",
-        "topic_name": "Joseph Hostetler"
-      }
-    ]
-  },
-  {
     "article_id": "CBMixgFBVV95cUxOREdkNkRZM09mTV9mVjgySjZseTZydFZ1N1o5c2dLSU5BakVidC1XZFJSSEpySk1QTm5HM0xrN3VGRlJfQWQwcUZ3emZuTm80RVlEcmpaMGVwVWg3U0ZrY0NjSWQ3S0Z0RVdfWm9EdXQ3UE5qcWd6OGM3RDN6R0lkQ09DYTVzeVV4dl9mbnVZbDJyTmlvcW05S19wNEhwbUZ5dUtfcDhudWd5dHA4dERCeGhYWHpNdjNDUUo1UUlpMU1ieG1VZnc",
     "title": "Can Stellar Succeed as a Payments Network While XLM’s Price Stays Low?",
     "link": "https://247wallst.com/investing/cryptocurrency/2026/12/24/can-stellar-succeed-as-a-payments-network-while-xlms-price-stays-low/",
@@ -1754,29 +1706,6 @@
     "related_topics": []
   },
   {
-    "article_id": "CBMiwgFBVV95cUxPN2VkT3NRc0N3ckNpUFl1VTdZQlNZZVJpbzBmcUdOT2VYVjNRRWYyTlFObjRuQzhMQ3BoRllRV2djYVZGV1BOQXpLTFJSQktISU04OWZTbGl6Y2FJS0FHNWFyQUR2elF1eTU3YU9CYnRGTVRFRlNDVGZGYU1Ja0tKNTZ6Ykw3WUlpbmlXWVgyZ3pKc1ZHVWhBTjVXMVF5VmYzT1hfUDNFemV5VkFXMjhGMTZqWl83c1kxbjIzQnhPOV9aZw",
-    "title": "Prediction: Could 10,000 Dogecoin Ever Be Worth as Much as 1,000 XRP?",
-    "link": "https://247wallst.com/investing/cryptocurrency/2026/12/19/prediction-could-10000-dogecoin-ever-be-worth-as-much-as-1000-xrp/",
-    "snippet": "10000 Dogecoin is worth about $501 and 1000 XRP about $798. Here's what would need to change for these two to be valued equally again.",
-    "photo_url": "https://247wallst.com/wp-content/uploads/2026/12/shutterstock_1976930492-400x267.jpg",
-    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNWxTa1U1T1VwdWNtOVRPVGh2VFJDTEFoaVFBeWdLTWdZUmg1QW9zZ1k=-w200-h200-p-df-rw",
-    "published_datetime_utc": "2026-12-19T21:13:00.000Z",
-    "authors": [
-      "Sam Daodu"
-    ],
-    "source_url": "https://247wallst.com",
-    "source_name": "24/7 Wall St.",
-    "source_logo_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://247wallst.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_favicon_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://247wallst.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_publication_id": "CAAqKAgKIiJDQklTRXdnTWFnOEtEVEkwTjNkaGJHeHpkQzVqYjIwb0FBUAE",
-    "related_topics": [
-      {
-        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZzWkdweU1XdDJaaElDWlc0b0FBUAE",
-        "topic_name": "Sam Daodu"
-      }
-    ]
-  },
-  {
     "article_id": "CBMimwFBVV95cUxQb3V1bHpBYXM1RXNZOG9xdmZYaXZPeTVNVUNWN1ZyT2NaVXdhMXJrLXdrQXoxZGdCMkZXWXBBakdwQzFYX21aWG5QZ3QyVWNMa1dLTTM5U3dQSXVoRlFzXzdWZ056N0tNTVFRN3RGZ1VfU2JpdHk4eTI1d0V2WU1TVllFN01KTUlkcEJfcTRxQVB5S0ZmbWhsUlRfTQ",
     "title": "Coinbase CEO Says Crypto’s Speculative Days Are Over",
     "link": "https://www.pymnts.com/cryptocurrency/2026/coinbase-ceo-says-cryptos-speculative-days-are-over/",
@@ -1793,13 +1722,13 @@
     "related_topics": []
   },
   {
-    "article_id": "CBMitAFBVV95cUxPVkc0UFNYYnV5VEhoWXZMbE1qLWRLRHluYVB5UGVmUnFwNXY2T3JhYlAtUzVoUW8yMGQ3M3lpTFhVaVV3aFFEcGE4dUluMHlwaWtkTEFIdXhCTjZZQzRBRnhXa0RldkxzN2dWNm52el9BakpaRFVyd3EtVkVtdlBSczVrclBlWEVyMGhmZ0g5cVJRc2pRUVE3V2QwZ3pJVVFNUDZQNmNjajFpLW5GM3lvV0tTSTc",
-    "title": "Could 100,000 Dogecoin Ever Be Worth More Than 1 Bitcoin?",
-    "link": "https://247wallst.com/investing/cryptocurrency/2026/12/24/could-100000-dogecoin-ever-be-worth-more-than-1-bitcoin/",
-    "snippet": "100000 Dogecoin surpassed 1 Bitcoin on 16 occasions in 2021. Discover what it would take for DOGE to achieve that benchmark again.",
-    "photo_url": "https://247wallst.com/wp-content/uploads/2026/12/shutterstock_2017898270-400x267.jpg",
-    "thumbnail_url": "https://news.google.com/api/attachments/CC8iL0NnNDNRMlJFT0ZKaU5XbDNXWHBMVFJDTEFoaVFBeWdLTWdrSmtaTEZOcWMxelFF=-w200-h200-p-df-rw",
-    "published_datetime_utc": "2026-12-24T23:27:00.000Z",
+    "article_id": "CBMizwFBVV95cUxNb3Ntcmp2a0h5cDhiTVl4T3BKMjRIRjRiQ1hpYzhBRXkxZkh4N2lSM2ZpWnl2VzBILW9VMWxWOXlzdlk3QlhWbEg1bnZ4YnFxTkRYbGJvdS15eWxYYnhnY25NSFdneGZmTjA4U0JqTlptS3UtZkp1SE5JMU5wWUVCNmtfSHZKbThrM0tDWXhrRHVDNWU3WjRiaElrb0RybnVhX0ZlVDE3QjlkMWJ3ZlJwdTNHQ2hRa0Z5UC1aNFp5elQxeUN5b3RSSFRQbXNMTW8",
+    "title": "Sui Is Down 89% and XRP 79%. Which Is More Likely to Recover Its All-Time High?",
+    "link": "https://247wallst.com/investing/cryptocurrency/2026/12/23/sui-is-down-89-and-xrp-79-which-is-more-likely-to-recover-its-all-time-high/",
+    "snippet": "Sui needs an 838% rally, and XRP requires a 374% increase to regain their all-time highs. We compare supply, ETF demand and catalysts.",
+    "photo_url": "https://247wallst.com/wp-content/uploads/2026/12/shutterstock_2612545249-400x267.jpg",
+    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNHdaVFJOWjFVM1VURkdRa2MzVFJDTEFoaVFBeWdLTWdZdGRaRE9NUWM=-w200-h200-p-df-rw",
+    "published_datetime_utc": "2026-12-24T03:09:00.000Z",
     "authors": [
       "Sam Daodu"
     ],
@@ -1816,36 +1745,13 @@
     ]
   },
   {
-    "article_id": "CBMiowFBVV95cUxObWtvdENBUUY2WlBPd2VYYVhxRzlqcmJXMUh3aDZId0s4SFNjV2l2bUNzUFN1dnlWSWoyLThWWDU5VGJIdEVFaHdLVXVabV9xeVBTT2dadEZWQjZ2TUtLa3NKOERGcWJ2R255endMdzV5RWxDUkhORlhjR0R6Ti1IUjAxNXZacUhERXpzeXhacDNwQ3E3Y2NIMGZfVGl4TERSbFcw",
-    "title": "The job interview that led to Binance's $6.3 billion crypto heist",
-    "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/job-interview-binances-6-3-billion-crypto-heist",
-    "snippet": "And that's what happened to an engineer at the Binance cryptocurrency exchange, after he was approached by a fake blockchain startup called CITA ...",
-    "photo_url": "https://blogapp.bitdefender.com/hotforsecurity/content/images/size/w600/2026/12/binance-interview-1.jpg",
-    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNTVaR3d0TW14RlluUTJTbEYxVFJDN0FoallCQ2dLTWdZdFZaVE9KUWc=-w200-h200-p-df-rw",
-    "published_datetime_utc": "2026-12-23T13:17:29.000Z",
-    "authors": [
-      "Graham Cluley"
-    ],
-    "source_url": "https://www.bitdefender.com",
-    "source_name": "Bitdefender",
-    "source_logo_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.bitdefender.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_favicon_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.bitdefender.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-    "source_publication_id": "CAAqKggKIiRDQklTRlFnTWFoRUtEMkpwZEdSbFptVnVaR1Z5TG1OdmJTZ0FQAQ",
-    "related_topics": [
-      {
-        "topic_id": "CAAqIggKIhxDQkFTRHdvSkwyMHZNR05tWHpSbkVnSmxiaWdBUAE",
-        "topic_name": "Graham Cluley"
-      }
-    ]
-  },
-  {
-    "article_id": "CBMizwFBVV95cUxNb3Ntcmp2a0h5cDhiTVl4T3BKMjRIRjRiQ1hpYzhBRXkxZkh4N2lSM2ZpWnl2VzBILW9VMWxWOXlzdlk3QlhWbEg1bnZ4YnFxTkRYbGJvdS15eWxYYnhnY25NSFdneGZmTjA4U0JqTlptS3UtZkp1SE5JMU5wWUVCNmtfSHZKbThrM0tDWXhrRHVDNWU3WjRiaElrb0RybnVhX0ZlVDE3QjlkMWJ3ZlJwdTNHQ2hRa0Z5UC1aNFp5elQxeUN5b3RSSFRQbXNMTW8",
-    "title": "Sui Is Down 89% and XRP 79%. Which Is More Likely to Recover Its All-Time High?",
-    "link": "https://247wallst.com/investing/cryptocurrency/2026/12/23/sui-is-down-89-and-xrp-79-which-is-more-likely-to-recover-its-all-time-high/",
-    "snippet": "Sui needs an 838% rally, and XRP requires a 374% increase to regain their all-time highs. We compare supply, ETF demand and catalysts.",
-    "photo_url": "https://247wallst.com/wp-content/uploads/2026/12/shutterstock_2612545249-400x267.jpg",
-    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNHdaVFJOWjFVM1VURkdRa2MzVFJDTEFoaVFBeWdLTWdZdGRaRE9NUWM=-w200-h200-p-df-rw",
-    "published_datetime_utc": "2026-12-24T03:09:00.000Z",
+    "article_id": "CBMitAFBVV95cUxPVkc0UFNYYnV5VEhoWXZMbE1qLWRLRHluYVB5UGVmUnFwNXY2T3JhYlAtUzVoUW8yMGQ3M3lpTFhVaVV3aFFEcGE4dUluMHlwaWtkTEFIdXhCTjZZQzRBRnhXa0RldkxzN2dWNm52el9BakpaRFVyd3EtVkVtdlBSczVrclBlWEVyMGhmZ0g5cVJRc2pRUVE3V2QwZ3pJVVFNUDZQNmNjajFpLW5GM3lvV0tTSTc",
+    "title": "Could 100,000 Dogecoin Ever Be Worth More Than 1 Bitcoin?",
+    "link": "https://247wallst.com/investing/cryptocurrency/2026/12/24/could-100000-dogecoin-ever-be-worth-more-than-1-bitcoin/",
+    "snippet": "100000 Dogecoin surpassed 1 Bitcoin on 16 occasions in 2021. Discover what it would take for DOGE to achieve that benchmark again.",
+    "photo_url": "https://247wallst.com/wp-content/uploads/2026/12/shutterstock_2017898270-400x267.jpg",
+    "thumbnail_url": "https://news.google.com/api/attachments/CC8iL0NnNDNRMlJFT0ZKaU5XbDNXWHBMVFJDTEFoaVFBeWdLTWdrSmtaTEZOcWMxelFF=-w200-h200-p-df-rw",
+    "published_datetime_utc": "2026-12-24T23:27:00.000Z",
     "authors": [
       "Sam Daodu"
     ],
@@ -1885,10 +1791,49 @@
     ]
   },
   {
+    "article_id": "CBMiRkFVX3lxTE1pZXdWVHEzT21aS2RrYWx1SHdQY3h3aEFHRk9WWkg5NmhYckJrMDhGNWNCQ21lQW5LaTF5V1ozZmZDN20yNXfSAUtBVV95cUxQWnFzckhXQlpjbmcyZjNiU2doYzlMWTRVRzh5cU84TUc5MW0wRUdIMnBnM0FsWTdhVmxnYmdIY0lTR3J4Mm9jZ1RuTk0",
+    "title": "Trump's wealth decreased by $1.3 billion in a year, despite cryptocurrency income",
+    "link": "https://nashaniva.com/en/412422",
+    "snippet": "According to Forbes estimates, over the year Donald Trump's net worth fell from $7.3 billion to $6 billion. His wealth was particularly hit ...",
+    "photo_url": "https://nashaniva.com/photos/z_2026_12/trump_getty261225-29uka.jpeg",
+    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNVNaVFpSYm14WlNYZENlRU5hVFJERUF4aW1CU2dLTWdhcFJKaXVuUWs=-w200-h200-p-df-rw",
+    "published_datetime_utc": "2026-12-25T09:13:19.000Z",
+    "authors": [],
+    "source_url": "https://nashaniva.com",
+    "source_name": "Наша Ніва",
+    "source_logo_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://nashaniva.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_favicon_url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://nashaniva.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_publication_id": "CAAqKAgKIiJDQklTRXdnTWFnOEtEVzVoYzJoaGJtbDJZUzVqYjIwb0FBUAE",
+    "related_topics": []
+  },
+  {
+    "article_id": "CBMiowFBVV95cUxObWtvdENBUUY2WlBPd2VYYVhxRzlqcmJXMUh3aDZId0s4SFNjV2l2bUNzUFN1dnlWSWoyLThWWDU5VGJIdEVFaHdLVXVabV9xeVBTT2dadEZWQjZ2TUtLa3NKOERGcWJ2R255endMdzV5RWxDUkhORlhjR0R6Ti1IUjAxNXZacUhERXpzeXhacDNwQ3E3Y2NIMGZfVGl4TERSbFcw",
+    "title": "The job interview that led to Binance's $6.3 billion crypto heist",
+    "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/job-interview-binances-6-3-billion-crypto-heist",
+    "snippet": "And that's what happened to an engineer at the Binance cryptocurrency exchange, after he was approached by a fake blockchain startup called CITA ...",
+    "photo_url": "https://blogapp.bitdefender.com/hotforsecurity/content/images/size/w600/2026/12/binance-interview-1.jpg",
+    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNTVaR3d0TW14RlluUTJTbEYxVFJDN0FoallCQ2dLTWdZdFZaVE9KUWc=-w200-h200-p-df-rw",
+    "published_datetime_utc": "2026-12-23T13:17:29.000Z",
+    "authors": [
+      "Graham Cluley"
+    ],
+    "source_url": "https://www.bitdefender.com",
+    "source_name": "Bitdefender",
+    "source_logo_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.bitdefender.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_favicon_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.bitdefender.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_publication_id": "CAAqKggKIiRDQklTRlFnTWFoRUtEMkpwZEdSbFptVnVaR1Z5TG1OdmJTZ0FQAQ",
+    "related_topics": [
+      {
+        "topic_id": "CAAqIggKIhxDQkFTRHdvSkwyMHZNR05tWHpSbkVnSmxiaWdBUAE",
+        "topic_name": "Graham Cluley"
+      }
+    ]
+  },
+  {
     "article_id": "CBMiiwFBVV95cUxNNGlSVFo0WHhVNXREUzJMbVl3U0Nld0NXdVZxNnV5cUNfaWF0cW04RHNUUEhDZGdWbUNndEltdUQwYzNRd2hxUHU0QUxvcHIzZTdKQ1BpblpjZzZBOUdWbnR0cnVGM0h4Y21CVWxXQzg2OTktZTl1QVFCa21vSDJ1bkh3dmFRY2pSN0JZ",
     "title": "Pumpfun Referral Code \"get10\" – Connecting Your Cryptocurrency Wallet…",
     "link": "https://steady.page/en/referral-code4467/posts/54aeaed0-6a63-490a-a05d-4cf435d4eefe",
-    "snippet": "A compatible wallet allows users to access supported platform features, manage digital assets and approve blockchain transactions.",
+    "snippet": "Discovering newly launched tokens. · Viewing token prices and market activity. · Creating supported digital tokens. · Buying and selling tokens.",
     "photo_url": "https://assets.steadyhq.com/gfx/brand2019/steady_icon_white_in_purple.png",
     "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNW1kazVOY21OWlZsazRVMWRxVFJDYUFoaWFBaWdLTWdhbGRJNnRMUVk=-w200-h200-p-df-rw",
     "published_datetime_utc": "2026-12-24T22:25:05.000Z",
@@ -1904,7 +1849,7 @@
     "article_id": "CBMitwFBVV95cUxOS2RsTlliOU5QemNNNTFldUVZX3Q4ZmxIV2t3V1BXcklKcEVMaHAxTmpLWXZ0bzl0UUpaNkZMeE9iaEh0ZFZXRHU0aG5saHdScWd2YlN4R0NzVlBoMVkwZ1doUWg4THZPZU1rdTF4bGhEUnJwaGJ6ODVkMEJ5TmVMWm1IMEw4alhEbGt2c1dMUUVDa1dKMXFiYkRXVENha3VxalFQakxMMjNTZnZoS1VPSnNWVzdUaVE",
     "title": "What Could 10,000 Cardano Be Worth in the Next Bull Market?",
     "link": "https://247wallst.com/investing/cryptocurrency/2026/12/23/what-could-10000-cardano-be-worth-in-the-next-bull-market/",
-    "snippet": "A rebound to a $20 billion market value would lift 10,000 Cardano from about $1,300 to roughly $5,000, the most attainable scenario.",
+    "snippet": "Quick Read · A rebound to a $20 billion market value would lift 10,000 Cardano from about $1,300 to roughly $5,000, the most attainable scenario.",
     "photo_url": "https://247wallst.com/wp-content/uploads/2026/12/shutterstock_2024898998-400x267.jpg",
     "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNTZTM1UyTUZwUVExWXpkWHAzVFJDTEFoaVFBeWdLTWdZUmVKWm9yZ2M=-w200-h200-p-df-rw",
     "published_datetime_utc": "2026-12-24T00:53:00.000Z",
@@ -1950,7 +1895,7 @@
     "article_id": "CBMikgFBVV95cUxNS1dOeU1JeUxmTFVmSG95TVE3VTg2SnpIcjgzTHlpX0NYeHdLYlgxOWFLQm85c1Fmd2lQdkppQjA5THFOTEEwT0I1Z2VpTl8zQ1VDYm9TWVJOTlBXNUxTeHlXNDlXTjBNX2M0RU1zT21wZVp0dUxCNkJPUnkyUHkwdDdQcWUwTW5iaUF5cTRHckZLdw",
     "title": "China plans to broaden the definition of cryptocurrency mining",
     "link": "https://incrypted.com/en/china-plans-to-broaden-the-definition-of-cryptocurrency-mining/",
-    "snippet": "Chinese authorities have proposed expanding the definition of cryptocurrency mining. The initiative covers the entire equipment supply chain, ...",
+    "snippet": "Chinese authorities have proposed expanding the definition of cryptocurrency mining. The initiative covers the entire equipment supply chain ...",
     "photo_url": "https://incrypted.com/wp-content/uploads/2023/06/china-blockchain-standard-scaled.jpg",
     "thumbnail_url": "https://news.google.com/api/attachments/CC8iL0NnNVFaME5tYm10bFpWQlZTR0ZSVFJDeUF4akNCU2dLTWdtSmdaTFZNQ2VhemdF=-w200-h200-p-df-rw",
     "published_datetime_utc": "2026-12-24T11:33:05.000Z",
@@ -1961,5 +1906,74 @@
     "source_favicon_url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://incrypted.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
     "source_publication_id": "CAAqKAgKIiJDQklTRXdnTWFnOEtEV2x1WTNKNWNIUmxaQzVqYjIwb0FBUAE",
     "related_topics": []
+  },
+  {
+    "article_id": "CBMikwFBVV95cUxOSjFQOUV2YU5FTkdVT21rUllxSG5wXzAySkxDSXAyQWhhOEk0VUUzMF9EM3hZOW9IMEktZndaUGlKRlNwWU5RQzd1WTBDdzMxT21BSllyNlc1MnRyN0NSWEhxSk9zOTg0NDBDRGF6ZVM4ZzdLT2FyQnZIMHBtSkRoSkppZkNlTnEtQnhzTDBUelJnZ1E",
+    "title": "INTERPOL Takes Aim at Global Crypto Crime with New Asset-Tracing System",
+    "link": "https://jcfa.org/interpol-takes-aim-at-global-crypto-crime-with-new-asset-tracing-system/",
+    "snippet": "The permanent adoption of the Silver Notice gives international law enforcement a new tool to track illicit wealth across borders, ...",
+    "photo_url": "https://jcfa.org/wp-content/uploads/2026/12/interpol_korea_upscl-e1798114728175.jpg",
+    "thumbnail_url": "https://news.google.com/api/attachments/CC8iL0NnNUhVMHQ2WW01NVZYTkxlRzVrVFJDZkF4amlCU2dLTWdtUlU0b0hPbVpVU0FJ=-w200-h200-p-df-rw",
+    "published_datetime_utc": "2026-12-24T12:19:36.000Z",
+    "authors": [
+      "Ella Rosenberg"
+    ],
+    "source_url": "https://jcfa.org",
+    "source_name": "Jerusalem Center for Security and Foreign Affairs",
+    "source_logo_url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://jcfa.org&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_favicon_url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://jcfa.org&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_publication_id": null,
+    "related_topics": [
+      {
+        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZ6YXpreFlqQXpkeElDWlc0b0FBUAE",
+        "topic_name": "Ella Rosenberg"
+      }
+    ]
+  },
+  {
+    "article_id": "CBMirgFBVV95cUxNS2F5bG4tOGtuYXdqMUZoeTc2cGhaWmJnV3BObFZJT3FsN0poTzRNbmpCTzdfbHZ1WlNpR2pmT242LU9TR25vVVhhb1AzOF9weDBUOE5VUDJHaGFhMV82d3p3d1kzVm1ON3ZtUWFWY0pOc3lIOFNYQlpseWdWQ2JGZVR4MzhYYkV2VTlOY2VybkZreW5SOTJsTGpwc0xsYjlneWg4SkpxVFM4akppRXc",
+    "title": "Prediction: Can XRP Recover Its 2026 Losses in 2027?",
+    "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/prediction-can-xrp-recover-its-2026-losses-in-2027/",
+    "snippet": "XRP needs about a 125% gain to return to its $1.84 close from the end of 2025. Here's what that would take under 2027 scenarios.",
+    "photo_url": "https://247wallst.com/wp-content/uploads/2026/03/shutterstock-2574978611-huge-licensed-scaled.jpg",
+    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNDVWRkUzTkdwZlVFZEJSRzlIVFJERUF4aW1CU2dLTWdZbGRZcXRLUVU=-w200-h200-p-df-rw",
+    "published_datetime_utc": "2026-12-25T17:01:00.000Z",
+    "authors": [
+      "Sam Daodu"
+    ],
+    "source_url": "https://247wallst.com",
+    "source_name": "24/7 Wall St.",
+    "source_logo_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://247wallst.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_favicon_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://247wallst.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_publication_id": "CAAqKAgKIiJDQklTRXdnTWFnOEtEVEkwTjNkaGJHeHpkQzVqYjIwb0FBUAE",
+    "related_topics": [
+      {
+        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZzWkdweU1XdDJaaElDWlc0b0FBUAE",
+        "topic_name": "Sam Daodu"
+      }
+    ]
+  },
+  {
+    "article_id": "CBMizgFBVV95cUxOSEU0bXpLVjBRZXA3bk1wa29NajdvNUp3UUR4TzlSbWh4OFJXUVhyamZRclRkT3RObW5jX3dIV2E2ZHc2bkZiNUdZeWxobjZpbmYyUk11RW44eFlhMk9KSm1oeFVJTjNoZ0FnREJ3eE8xZkFzZ3pWT1B3SzMyaEtrR1piM1E0VHFxV3VnU3N4cDk5WFlxbGI2N19yYmlEa0JLXzIyWFlGZDZzZGh3TXBEbHMtM01WYktza3RYTFo2WHVMMFgxYUpfWFZPdzcwUQ",
+    "title": "Will Bitcoin and XRP Holders Have to Move Their Coins for Quantum Security?",
+    "link": "https://247wallst.com/investing/cryptocurrency/2026/12/21/will-bitcoin-and-xrp-holders-have-to-move-their-coins-for-quantum-security/",
+    "snippet": "Bitcoin and XRP holders don't have to move coins for quantum security yet. Here's how each network's proposed upgrade path works.",
+    "photo_url": "https://247wallst.com/wp-content/uploads/2026/03/shutterstock-2144969723-huge-licensed-scaled-400x267.jpg",
+    "thumbnail_url": "https://news.google.com/api/attachments/CC8iK0NnNVlhM0ZwTVdsVWVqTnNORWhOVFJDTEFoaVFBeWdLTWdhUk1ZeHVNUVk=-w200-h200-p-df-rw",
+    "published_datetime_utc": "2026-12-21T23:42:00.000Z",
+    "authors": [
+      "Sam Daodu"
+    ],
+    "source_url": "https://247wallst.com",
+    "source_name": "24/7 Wall St.",
+    "source_logo_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://247wallst.com&client=NEWS_360&size=256&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_favicon_url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://247wallst.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "source_publication_id": "CAAqKAgKIiJDQklTRXdnTWFnOEtEVEkwTjNkaGJHeHpkQzVqYjIwb0FBUAE",
+    "related_topics": [
+      {
+        "topic_id": "CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEZzWkdweU1XdDJaaElDWlc0b0FBUAE",
+        "topic_name": "Sam Daodu"
+      }
+    ]
   }
 ]
